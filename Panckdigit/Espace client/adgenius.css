@@ -1,0 +1,729 @@
+/* =========================================================
+   PANCKDIGIT — Lancer une publicité (AdGenius)
+   Étend app.css. Ne redéfinit aucun token ni composant
+   de la coquille applicative.
+   ========================================================= */
+
+.content-inner-wizard { max-width: 1080px; }
+
+/* =========================================================
+   BARRE DE PROGRESSION
+   ========================================================= */
+.wizard-progress { margin-bottom: 28px; }
+
+.wizard-progress-list {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 4px;
+}
+.wp-step {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+  flex: 1;
+  position: relative;
+  text-align: center;
+}
+.wp-step:not(:last-child)::after {
+  content: "";
+  position: absolute;
+  top: 15px;
+  left: calc(50% + 22px);
+  right: calc(-50% + 22px);
+  height: 2px;
+  background: var(--line);
+  z-index: 0;
+}
+.wp-step.is-done:not(:last-child)::after { background: var(--success); }
+
+.wp-dot {
+  width: 30px; height: 30px;
+  border-radius: 50%;
+  background: #fff;
+  border: 2px solid var(--line-strong);
+  color: var(--ink-faint);
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-head);
+  font-weight: 700;
+  font-size: 13px;
+  position: relative;
+  z-index: 1;
+  transition: border-color .18s ease, background .18s ease, color .18s ease;
+}
+.wp-label {
+  font-size: 12px;
+  font-weight: 500;
+  color: var(--ink-faint);
+}
+.wp-step.is-current .wp-dot { border-color: var(--primary); color: var(--primary); background: var(--primary-tint); }
+.wp-step.is-current .wp-label { color: var(--ink); font-weight: 700; }
+.wp-step.is-done .wp-dot { border-color: var(--success); background: var(--success); color: #fff; }
+.wp-step.is-done .wp-label { color: var(--ink-soft); }
+
+@media (max-width: 860px) {
+  .wizard-progress-list { display: none; }
+}
+
+.wizard-progress-mobile { display: none; }
+@media (max-width: 860px) {
+  .wizard-progress-mobile { display: block; }
+  .wizard-progress-mobile > span {
+    display: block; font-size: 13.5px; font-weight: 700; color: var(--ink);
+    margin-bottom: 8px;
+  }
+  .wizard-progress-bar-track {
+    height: 6px; background: var(--line); border-radius: var(--r-pill); overflow: hidden;
+  }
+  .wizard-progress-bar-fill {
+    height: 100%; background: var(--primary); border-radius: var(--r-pill);
+    transition: width .25s ease; width: 14.28%;
+  }
+}
+
+/* =========================================================
+   CONTENEUR DES ÉTAPES
+   ========================================================= */
+.wizard-shell {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  padding: 32px clamp(20px, 4vw, 40px);
+}
+@media (max-width: 560px) { .wizard-shell { padding: 24px 18px; } }
+
+.wizard-step { display: none; animation: wizardFade .2s ease; }
+.wizard-step.is-active { display: block; }
+@keyframes wizardFade { from { opacity: 0; transform: translateY(6px); } to { opacity: 1; transform: translateY(0); } }
+
+.wizard-step-head { margin-bottom: 24px; max-width: 560px; }
+.wizard-step-head h2 { font-size: clamp(20px, 2.6vw, 24px); margin-bottom: 6px; }
+.wizard-step-head p { font-size: 14.5px; color: var(--ink-soft); display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+
+.badge-info {
+  font-size: 11px; font-weight: 700;
+  color: var(--primary-deep); background: var(--primary-tint);
+  padding: 3px 9px; border-radius: var(--r-pill);
+}
+.wizard-note {
+  margin-top: 18px;
+  font-size: 13px;
+  color: var(--ink-faint);
+  background: var(--bg);
+  border-radius: var(--r-sm);
+  padding: 11px 14px;
+}
+
+/* ---------- Deux colonnes formulaire + aperçu ---------- */
+.wizard-split {
+  display: grid;
+  grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr);
+  gap: 32px;
+  align-items: start;
+}
+@media (max-width: 900px) { .wizard-split { grid-template-columns: 1fr; } }
+.wizard-form-col { display: flex; flex-direction: column; gap: 18px; min-width: 0; }
+.wizard-preview-col {
+  position: sticky;
+  top: 90px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+@media (max-width: 900px) { .wizard-preview-col { position: static; } }
+.preview-title { font-size: 12.5px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--ink-faint); }
+
+/* =========================================================
+   CARTES DE CHOIX (objectif / plateformes)
+   ========================================================= */
+.choice-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+@media (max-width: 760px) { .choice-grid { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 480px) { .choice-grid { grid-template-columns: 1fr; } }
+
+.choice-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+  text-align: left;
+  padding: 18px 16px;
+  border: 1.5px solid var(--line);
+  border-radius: var(--r-md);
+  background: #fff;
+  font-family: inherit;
+  transition: border-color .15s ease, background .15s ease, transform .12s ease;
+}
+.choice-card:hover { border-color: var(--line-strong); transform: translateY(-1px); }
+.choice-card.is-selected {
+  border-color: var(--primary);
+  background: var(--primary-tint);
+  box-shadow: 0 0 0 3px rgba(47,92,255,.10);
+}
+.choice-emoji { font-size: 22px; line-height: 1; }
+.choice-card strong { font-size: 14.5px; color: var(--ink); }
+.choice-card span:not(.choice-emoji) { font-size: 12.5px; color: var(--ink-soft); line-height: 1.4; }
+.choice-card.is-selected strong { color: var(--primary-deep); }
+
+.choice-grid-platforms { grid-template-columns: repeat(4, 1fr); }
+@media (max-width: 620px) { .choice-grid-platforms { grid-template-columns: repeat(2, 1fr); } }
+.platform-card { flex-direction: row; align-items: center; gap: 12px; padding: 14px 16px; }
+.platform-ico {
+  width: 34px; height: 34px; border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  font-family: var(--font-head); font-weight: 800; font-size: 12.5px;
+  flex-shrink: 0;
+}
+
+/* ---------- Pastilles (genre / type budget) ---------- */
+.pill-group { display: inline-flex; gap: 8px; flex-wrap: wrap; }
+.pill-choice {
+  padding: 9px 18px;
+  border-radius: var(--r-pill);
+  border: 1.5px solid var(--line);
+  background: #fff;
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink-soft);
+  font-family: inherit;
+  transition: border-color .15s ease, background .15s ease, color .15s ease;
+}
+.pill-choice:hover { border-color: var(--line-strong); }
+.pill-choice.is-selected { border-color: var(--primary); background: var(--primary-tint); color: var(--primary-deep); }
+
+/* =========================================================
+   FORMULAIRES (repris du pattern Contact, adapté au wizard)
+   ========================================================= */
+.field { display: flex; flex-direction: column; gap: 7px; }
+.field-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+@media (max-width: 560px) { .field-row { grid-template-columns: 1fr; } }
+
+.field label { font-size: 13px; font-weight: 600; color: var(--ink); }
+.field input[type="text"], .field input[type="email"], .field input[type="url"],
+.field input[type="number"], .field input[type="date"],
+.field textarea, .select-wrap select {
+  width: 100%;
+  padding: 12px 14px;
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  font-family: inherit;
+  font-size: 14.5px;
+  color: var(--ink);
+  transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.field input[type="text"], .field input[type="email"],
+.field input[type="url"], .field input[type="number"], .field input[type="date"] { height: 48px; }
+.field textarea { min-height: 96px; resize: vertical; line-height: 1.55; }
+.field input:focus, .field textarea:focus, .select-wrap select:focus {
+  outline: none; border-color: var(--primary); background: #fff;
+  box-shadow: 0 0 0 4px rgba(47,92,255,.10);
+}
+.field input[aria-invalid="true"], .field textarea[aria-invalid="true"], .select-wrap select[aria-invalid="true"] {
+  border-color: #E4635A; background: #FEF4F3;
+}
+.select-wrap { position: relative; }
+.select-wrap select { appearance: none; -webkit-appearance: none; padding-right: 40px; cursor: pointer; }
+.select-caret { position: absolute; right: 14px; top: 50%; transform: translateY(-50%); color: var(--ink-faint); pointer-events: none; }
+
+.field-error { display: none; font-size: 12.5px; color: #C0392B; font-weight: 500; }
+.field-error.is-visible { display: block; }
+
+/* =========================================================
+   OFFRE — carte d'aperçu
+   ========================================================= */
+.offer-preview-card {
+  background: var(--bg-alt);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: 20px;
+}
+.offer-preview-eyebrow {
+  display: block;
+  font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+  color: var(--ink-faint); margin-bottom: 10px;
+}
+.offer-preview-name { display: block; font-size: 15.5px; margin-bottom: 6px; }
+.offer-preview-desc { font-size: 13px; color: var(--ink-soft); line-height: 1.55; margin-bottom: 12px; }
+.offer-preview-price { font-family: var(--font-head); font-size: 18px; font-weight: 700; color: var(--primary-deep); }
+
+/* =========================================================
+   AUDIENCE
+   ========================================================= */
+.audience-section { margin-bottom: 26px; }
+.audience-section:last-child { margin-bottom: 0; }
+.audience-section h3 { font-size: 14px; font-weight: 700; color: var(--ink); margin-bottom: 12px; }
+
+.tag-input-wrap { display: flex; flex-direction: column; gap: 10px; }
+.tag-list { display: flex; flex-wrap: wrap; gap: 8px; min-height: 0; }
+.tag-chip {
+  display: inline-flex; align-items: center; gap: 6px;
+  background: var(--primary-tint); color: var(--primary-deep);
+  font-size: 13px; font-weight: 600;
+  padding: 6px 8px 6px 12px;
+  border-radius: var(--r-pill);
+}
+.tag-chip button {
+  width: 16px; height: 16px; border-radius: 50%;
+  background: rgba(47,92,255,.15); border: none;
+  color: var(--primary-deep); font-size: 10px;
+  display: flex; align-items: center; justify-content: center;
+}
+.tag-input-row { display: flex; gap: 10px; }
+.tag-input-row input {
+  flex: 1; height: 44px; padding: 0 14px;
+  border-radius: 10px; border: 1px solid var(--line-strong);
+  background: var(--bg); font-family: inherit; font-size: 14px;
+}
+.tag-input-row input:focus { outline: none; border-color: var(--primary); background: #fff; }
+.tag-suggestions { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: 12.5px; color: var(--ink-faint); }
+.tag-suggestion {
+  border: 1px dashed var(--line-strong);
+  background: transparent;
+  padding: 5px 11px;
+  border-radius: var(--r-pill);
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  font-family: inherit;
+  transition: border-color .15s ease, color .15s ease;
+}
+.tag-suggestion:hover { border-color: var(--primary); color: var(--primary); }
+
+/* =========================================================
+   MÉDIA (glisser-déposer)
+   ========================================================= */
+.media-required-hint { font-size: 11.5px; font-weight: 600; color: var(--warn); }
+.media-drop {
+  border: 1.5px dashed var(--line-strong);
+  border-radius: var(--r-md);
+  padding: 26px 16px;
+  text-align: center;
+  cursor: pointer;
+  color: var(--ink-faint);
+  transition: border-color .15s ease, background .15s ease;
+}
+.media-drop:hover, .media-drop:focus-visible { border-color: var(--primary); background: var(--primary-tint); }
+.media-drop.is-dragover { border-color: var(--primary); background: var(--primary-tint); }
+.media-drop svg { margin: 0 auto 8px; }
+.media-drop p { font-size: 13.5px; color: var(--ink-soft); margin-bottom: 6px; }
+.media-browse-link { color: var(--primary); font-weight: 600; text-decoration: underline; text-underline-offset: 2px; }
+.media-drop-note { font-size: 11.5px; color: var(--ink-faint); }
+
+.media-selected {
+  margin-top: 10px;
+  display: flex; align-items: center; gap: 10px;
+  border: 1px solid var(--line); border-radius: var(--r-sm);
+  padding: 9px 12px;
+  font-size: 13px; color: var(--ink-soft);
+}
+.media-selected img { width: 34px; height: 34px; border-radius: 6px; object-fit: cover; flex-shrink: 0; }
+.media-selected span { flex: 1; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.media-remove-btn {
+  width: 22px; height: 22px; border-radius: 50%;
+  border: none; background: var(--bg); color: var(--ink-faint);
+  flex-shrink: 0; font-size: 11px;
+}
+.media-remove-btn:hover { background: #FEF4F3; color: #C0392B; }
+
+/* =========================================================
+   CONSEIL PANCKDIGIT
+   ========================================================= */
+.advice-box {
+  background: var(--primary-tint);
+  border: 1px solid var(--primary-tint-2);
+  border-radius: var(--r-md);
+  padding: 14px 16px;
+}
+.advice-tag { display: block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em; color: var(--primary-deep); margin-bottom: 5px; }
+.advice-box p { font-size: 13.5px; color: var(--primary-deep); line-height: 1.55; margin: 0; }
+
+/* =========================================================
+   APERÇU PUBLICITAIRE (mock)
+   ========================================================= */
+.ad-preview-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+}
+.ad-preview-media {
+  height: 140px;
+  background: var(--bg);
+  color: var(--ink-faint);
+  display: flex; align-items: center; justify-content: center;
+  overflow: hidden;
+}
+.ad-preview-media img { width: 100%; height: 100%; object-fit: cover; }
+.ad-preview-body { padding: 14px 16px 16px; }
+.ad-preview-company { display: block; font-size: 11.5px; font-weight: 700; color: var(--ink-faint); text-transform: uppercase; letter-spacing: .03em; margin-bottom: 6px; }
+.ad-preview-text { font-size: 13.5px; color: var(--ink); line-height: 1.5; margin-bottom: 8px; }
+.ad-preview-headline { display: block; font-size: 14.5px; color: var(--ink); margin-bottom: 12px; }
+.ad-preview-cta {
+  width: 100%;
+  padding: 10px;
+  border-radius: var(--r-sm);
+  border: none;
+  background: var(--primary);
+  color: #fff;
+  font-weight: 700;
+  font-size: 13.5px;
+  font-family: inherit;
+}
+.ad-preview-cta:disabled { background: var(--line-strong); color: var(--ink-faint); }
+.preview-disclaimer { font-size: 11px; color: var(--ink-faint); line-height: 1.5; }
+
+/* =========================================================
+   BUDGET — résumé
+   ========================================================= */
+.budget-summary-card {
+  background: var(--bg-alt);
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: 20px;
+}
+.budget-summary-row {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: 10px 0;
+  border-top: 1px solid var(--line);
+  font-size: 13.5px;
+  color: var(--ink-soft);
+}
+.budget-summary-row:first-of-type { border-top: none; padding-top: 0; }
+.budget-summary-row strong { color: var(--ink); font-weight: 700; }
+.budget-summary-total strong { color: var(--primary-deep); font-size: 16px; }
+
+/* =========================================================
+   VÉRIFICATION
+   ========================================================= */
+.review-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+  margin-bottom: 26px;
+}
+@media (max-width: 700px) { .review-grid { grid-template-columns: 1fr; } }
+
+.review-card {
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: 16px 18px;
+  background: var(--bg-alt);
+}
+.review-card-head {
+  display: flex; align-items: center; justify-content: space-between;
+  margin-bottom: 8px;
+}
+.review-card-label {
+  font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: .04em;
+  color: var(--ink-faint);
+}
+.review-card-edit {
+  font-size: 12.5px; font-weight: 600; color: var(--primary);
+  background: none; border: none; font-family: inherit;
+}
+.review-card-edit:hover { color: var(--primary-dark); }
+.review-card-value { font-size: 14.5px; color: var(--ink); line-height: 1.5; }
+.review-card-value.is-empty { color: var(--ink-faint); font-style: italic; }
+
+/* ---------- Checklist ---------- */
+.checklist-panel {
+  background: var(--bg-alt);
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  padding: 22px 24px;
+}
+.checklist-panel h3 { font-size: 15.5px; margin-bottom: 14px; }
+.checklist-list { display: flex; flex-direction: column; gap: 10px; }
+.checklist-item {
+  display: flex; align-items: flex-start; gap: 10px;
+  font-size: 13.5px; color: var(--ink-soft); line-height: 1.5;
+}
+.checklist-item .ci-icon { flex-shrink: 0; margin-top: 1px; }
+.checklist-item.is-ok .ci-icon { color: var(--success); }
+.checklist-item.is-missing .ci-icon { color: var(--warn); }
+.checklist-item.is-missing { color: #8A6416; font-weight: 500; }
+
+/* ---------- État succès ---------- */
+.success-panel {
+  text-align: center;
+  padding: 32px 16px 8px;
+}
+.success-icon {
+  width: 52px; height: 52px; border-radius: 50%;
+  background: var(--success-tint); color: var(--success);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 16px;
+}
+.success-panel h3 { font-size: 20px; margin-bottom: 8px; }
+.success-panel p { font-size: 14.5px; color: var(--ink-soft); max-width: 440px; margin: 0 auto 22px; line-height: 1.6; }
+.success-actions { display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; }
+
+/* =========================================================
+   BARRE DE NAVIGATION DU PARCOURS
+   ========================================================= */
+.wizard-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  margin-top: 20px;
+}
+.wizard-footer-right { display: flex; align-items: center; gap: 10px; }
+
+/* Boutons de navigation : icône + libellé, plus de caractères ←/→ bruts */
+.wizard-footer-right .btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  white-space: nowrap;
+}
+.wf-icon-back, .wf-icon-next, .wf-icon-submit { flex-shrink: 0; }
+
+/* "Annuler" : lien discret, ne rivalise plus visuellement avec l'action principale */
+.wizard-cancel-link {
+  background: none;
+  border: none;
+  font-family: inherit;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink-faint);
+  padding: 8px 4px;
+  cursor: pointer;
+  transition: color .15s ease;
+}
+.wizard-cancel-link:hover { color: var(--ink-soft); text-decoration: underline; text-underline-offset: 2px; }
+
+@media (max-width: 480px) {
+  .wizard-footer-right .btn { flex: 1; }
+}
+.confirm-overlay[hidden],
+.media-selected[hidden] {
+  display: none;
+}
+/* =========================================================
+   MODALE DE CONFIRMATION
+   ========================================================= */
+.confirm-overlay {
+  position: fixed; inset: 0;
+  background: rgba(16,21,43,.4);
+  display: flex; align-items: center; justify-content: center;
+  padding: 20px;
+  z-index: 300;
+}
+.confirm-modal {
+  background: #fff;
+  border-radius: var(--r-lg);
+  padding: 26px 26px 22px;
+  max-width: 380px;
+  width: 100%;
+  box-shadow: var(--shadow-float);
+}
+.confirm-modal h3 { font-size: 17px; margin-bottom: 8px; }
+.confirm-modal p { font-size: 14px; color: var(--ink-soft); margin-bottom: 20px; line-height: 1.55; }
+.confirm-actions { display: flex; gap: 10px; justify-content: flex-end; flex-wrap: wrap; }
+.confirm-danger { background: #C0392B; box-shadow: none; }
+.confirm-danger:hover { background: #A5301F; }
+
+/* =========================================================================================
+   =========================================================================================
+   PACK MOBILE — cibles tactiles, anti-débordement, barre d'action fixe, modale plein-bas
+   Tout ce qui suit affine spécifiquement le rendu < 640px sans toucher aux tokens app.css.
+   ========================================================================================= */
+
+/* ---------- Anti-débordement horizontal global sur la page wizard ---------- */
+.content-inner-wizard,
+.wizard-shell,
+.wizard-split,
+.wizard-form-col {
+  min-width: 0;
+}
+@media (max-width: 640px) {
+  .content-inner-wizard { overflow-x: hidden; }
+}
+
+/* ---------- En-têtes d'étape : lisibilité resserrée sur petit écran ---------- */
+@media (max-width: 640px) {
+  .wizard-step-head { margin-bottom: 20px; }
+  .wizard-step-head h2 { font-size: 19px; line-height: 1.3; }
+  .wizard-step-head p { font-size: 13.5px; line-height: 1.5; }
+  .badge-info { font-size: 10.5px; padding: 3px 8px; }
+}
+
+/* ---------- Cartes de choix : cibles tactiles ≥ 44px, colonnes qui respirent ---------- */
+@media (max-width: 640px) {
+  .choice-grid { gap: 10px; }
+  .choice-card {
+    padding: 16px 14px;
+    min-height: 84px;
+    border-radius: 12px;
+  }
+  .choice-card:active { transform: scale(.98); }
+  .choice-emoji svg { width: 20px; height: 20px; }
+  .choice-card strong { font-size: 14px; }
+  .choice-card span:not(.choice-emoji) { font-size: 12px; }
+
+  .choice-grid-platforms { grid-template-columns: repeat(2, 1fr); gap: 10px; }
+  .platform-card { min-height: 58px; padding: 12px 14px; }
+}
+@media (max-width: 380px) {
+  .choice-grid { grid-template-columns: 1fr; }
+}
+
+/* ---------- Pastilles : cibles tactiles confortables ---------- */
+@media (max-width: 640px) {
+  .pill-group { gap: 8px; width: 100%; }
+  .pill-choice {
+    min-height: 44px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 10px 16px;
+    font-size: 13.5px;
+  }
+}
+
+/* ---------- Champs de formulaire : taille tactile + anti-zoom iOS ---------- */
+@media (max-width: 640px) {
+  .field-row { gap: 14px; }
+
+  .field input[type="text"], .field input[type="email"], .field input[type="url"],
+  .field input[type="number"], .field input[type="date"],
+  .field textarea, .select-wrap select,
+  .tag-input-row input {
+    font-size: 16px; /* empêche le zoom automatique de Safari iOS au focus */
+  }
+  .field input[type="text"], .field input[type="email"],
+  .field input[type="url"], .field input[type="number"], .field input[type="date"],
+  .select-wrap select {
+    height: 50px;
+  }
+  .field textarea { min-height: 110px; }
+
+  .tag-input-row { flex-wrap: wrap; }
+  .tag-input-row input { flex: 1 1 100%; height: 48px; }
+  .tag-input-row #addInterestBtn,
+  .tag-input-row .btn { flex: 1 1 100%; height: 44px; }
+}
+
+/* ---------- Zone média : plus compacte, toujours cliquable confortablement ---------- */
+@media (max-width: 640px) {
+  .media-drop { padding: 22px 14px; }
+  .media-drop p { font-size: 13px; }
+  .media-selected { flex-wrap: wrap; }
+  .media-selected span { flex-basis: 100%; white-space: normal; }
+}
+
+/* ---------- Aperçus (offre / annonce / budget) : pleine largeur, pas de sticky ---------- */
+@media (max-width: 900px) {
+  .wizard-preview-col { margin-top: 4px; }
+}
+@media (max-width: 640px) {
+  .offer-preview-card, .budget-summary-card { padding: 16px; }
+  .ad-preview-media { height: 120px; }
+}
+
+/* ---------- Vérification : cartes empilées, texte plus dense ---------- */
+@media (max-width: 640px) {
+  .review-card { padding: 14px 16px; }
+  .checklist-panel { padding: 18px 16px; }
+}
+
+/* ---------- État succès : boutons pleine largeur ---------- */
+@media (max-width: 480px) {
+  .success-actions { flex-direction: column; width: 100%; }
+  .success-actions .btn { width: 100%; }
+}
+
+/* ---------- Barre de navigation : fixée en bas, pouce-friendly ---------- */
+@media (max-width: 640px) {
+  .content-inner-wizard { padding-bottom: 92px; }
+
+  .wizard-footer {
+    position: fixed;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 60;
+    margin-top: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 4px;
+    background: #fff;
+    border-top: 1px solid var(--line);
+    padding: 10px 16px calc(8px + env(safe-area-inset-bottom, 0px));
+    box-shadow: 0 -6px 18px rgba(16, 21, 43, .08);
+  }
+
+  .wizard-footer-right {
+    width: 100%;
+    display: flex;
+    gap: 10px;
+  }
+
+  /* Retour : bouton icône carré, ne dispute plus l'espace au CTA principal */
+  #backBtn {
+    flex: 0 0 48px;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+  }
+  .wf-back-text {
+    position: absolute;
+    width: 1px; height: 1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+  }
+
+  /* Le CTA principal (Continuer / Préparer ma campagne) prend toute la largeur restante */
+  #nextBtn, #submitBtn {
+    flex: 1;
+    height: 48px;
+    font-size: 14.5px;
+    padding: 0 12px;
+  }
+  #nextBtn .wf-btn-text, #submitBtn .wf-btn-text {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+
+  /* Annuler : lien discret centré sous la rangée principale */
+  .wizard-cancel-link {
+    align-self: center;
+    font-size: 12.5px;
+    padding: 4px;
+  }
+}
+
+@media (max-width: 340px) {
+  #submitBtn { font-size: 13px; }
+  #submitBtn .wf-icon-submit { width: 13px; height: 13px; }
+}
+
+/* ---------- Modale de confirmation : feuille ancrée en bas sur petit écran ---------- */
+@media (max-width: 480px) {
+  .confirm-overlay { align-items: flex-end; padding: 0; }
+  .confirm-modal {
+    max-width: 100%;
+    border-radius: 18px 18px 0 0;
+    padding: 22px 20px calc(20px + env(safe-area-inset-bottom, 0px));
+  }
+  .confirm-actions { flex-direction: column-reverse; }
+  .confirm-actions .btn { width: 100%; }
+}
+
+/* ---------- Accessibilité : respect de la réduction de mouvement ---------- */
+@media (prefers-reduced-motion: reduce) {
+  .wizard-step, .choice-card, .pill-choice, .media-drop, .wp-dot {
+    transition: none !important;
+    animation: none !important;
+  }
+}

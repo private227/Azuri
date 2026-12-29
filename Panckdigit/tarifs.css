@@ -1,0 +1,119 @@
+/* =========================================================
+   PANCKDIGIT — tarifs.css
+   Extends css/style.css with components specific to the
+   Tarifs (pricing) page.
+   ========================================================= */
+
+/* ---------- Price formatting ---------- */
+.price-amount .currency { font-size: 0.55em; font-weight: 600; margin-right: 2px; }
+.price-annual-note {
+  font-size: 12.5px;
+  color: var(--ink-faint);
+  margin-top: -14px;
+  margin-bottom: 18px;
+  display: none;
+}
+.price-annual-note.show { display: block; }
+.price-card.featured .price-annual-note { color: #C7D2FF; }
+
+/* ---------- Plan finder ---------- */
+.finder-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+@media (max-width: 760px) { .finder-grid { grid-template-columns: 1fr; } }
+.finder-card {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  padding: 26px;
+}
+.finder-card .finder-tag {
+  display: inline-block;
+  font-size: 12px; font-weight: 700;
+  color: var(--primary-deep);
+  background: var(--primary-tint);
+  padding: 4px 11px;
+  border-radius: var(--r-pill);
+  margin-bottom: 14px;
+}
+.finder-card h3 { font-size: 16.5px; margin-bottom: 8px; }
+.finder-card p { font-size: 14px; color: var(--ink-soft); }
+
+/* ---------- Value chain ---------- */
+.value-chain {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.value-node {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: 16px 20px;
+  text-align: center;
+  min-width: 118px;
+}
+.value-node .vico { color: var(--primary); margin-bottom: 8px; display: flex; justify-content: center; }
+.value-node strong { display: block; font-size: 13.5px; }
+.value-plus { color: var(--ink-faint); font-size: 20px; font-weight: 300; }
+@media (max-width: 760px) {
+  .value-chain { flex-direction: column; }
+  .value-plus { transform: rotate(90deg); }
+}
+.value-result {
+  text-align: center;
+  margin-top: 28px;
+  font-size: 15.5px;
+  color: var(--ink-soft);
+  max-width: 560px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* ---------- Credits ---------- */
+.credits-wrap {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 22px;
+}
+@media (max-width: 800px) { .credits-wrap { grid-template-columns: 1fr; } }
+.credits-panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  padding: 26px;
+}
+.credits-panel h3 { font-size: 16px; margin-bottom: 12px; }
+.credits-meter { display: flex; align-items: center; gap: 12px; margin-bottom: 16px; }
+.credits-bar { flex: 1; height: 10px; border-radius: var(--r-pill); background: var(--bg); overflow: hidden; }
+.credits-bar span { display: block; height: 100%; width: 64%; background: linear-gradient(90deg, var(--primary), var(--primary-dark)); border-radius: var(--r-pill); }
+.credits-meter strong { font-family: var(--font-head); font-size: 13.5px; white-space: nowrap; }
+.credits-steps { display: flex; flex-direction: column; gap: 10px; }
+.credits-steps li { display: flex; gap: 10px; font-size: 13.5px; color: var(--ink-soft); }
+.credits-steps .cnum { width: 20px; height: 20px; border-radius: 50%; background: var(--primary-tint); color: var(--primary-deep); font-size: 11px; font-weight: 700; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+
+/* ---------- Payments ---------- */
+.pay-methods { display: flex; gap: 14px; flex-wrap: wrap; margin-top: 20px; }
+.pay-chip {
+  display: flex; align-items: center; gap: 9px;
+  background: #fff; border: 1px solid var(--line);
+  border-radius: var(--r-pill);
+  padding: 9px 16px 9px 12px;
+  font-size: 13px; font-weight: 600; color: var(--ink-soft);
+}
+.pay-chip.soon { opacity: .55; }
+.pay-chip .picon { width: 22px; height: 22px; border-radius: 6px; background: var(--primary-tint); color: var(--primary); display: flex; align-items: center; justify-content: center; }
+.pay-chip .soon-tag { font-size: 10px; font-weight: 700; color: var(--ink-faint); background: var(--bg); padding: 1px 6px; border-radius: var(--r-pill); }
+
+/* ---------- Comparison table refinements ---------- */
+.compare-table td.yes, .compare-table td.dash { text-align: center; }
+.compare-table svg.tick { color: var(--success); }
+.compare-table .limited { font-size: 12.5px; font-weight: 600; color: #92680C; background: #FFF4DC; padding: 3px 9px; border-radius: var(--r-pill); }
+.compare-table .adv { font-size: 12.5px; font-weight: 600; color: var(--primary-deep); background: var(--primary-tint); padding: 3px 9px; border-radius: var(--r-pill); }
+.compare-table th:first-child, .compare-table td:first-child { text-align: left; }
+.compare-scroll-hint { display: none; font-size: 12px; color: var(--ink-faint); text-align: center; margin-top: 10px; }
+@media (max-width: 700px) { .compare-scroll-hint { display: block; } }

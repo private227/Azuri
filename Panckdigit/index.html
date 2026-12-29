@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PANCKDIGIT — Le copilote digital de votre entreprise</title>
+<meta name="description" content="PANCKDIGIT centralise vos finances, vos ventes, votre marketing et vos objectifs, et vous dit chaque jour quoi faire grâce à l'IA.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="url(#g1)"/>
+        <path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="16" cy="16.5" r="2.1" fill="white"/>
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs>
+      </svg>
+      PANCKDIGIT
+    </a>
+    <nav class="nav-desktop" aria-label="Navigation principale">
+      <div class="nav-links">
+        <a href="index.html" aria-current="page">Accueil</a>
+        <a href="fonctionnalites.html">Fonctionnalités</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="header-cta">
+        <a href="connexion.html" class="btn btn-ghost btn-sm">Connexion</a>
+        <a href="inscription.html" class="btn btn-primary btn-sm">Commencer gratuitement</a>
+      </div>
+    </nav>
+    <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav"><span></span></button>
+  </div>
+
+</header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Navigation mobile">
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+    <li><a href="tarifs.html">Tarifs</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    
+  </ul>
+  <div class="mobile-cta">
+    <a href="inscription.html" class="btn btn-primary btn-block">Commencer gratuitement</a>
+    <a href="connexion.html" class="btn btn-ghost btn-block">Connexion</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="hero">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="kicker">Piloté par l'IA</span>
+      <h1>Pilotez votre entreprise avec plus de clarté.</h1>
+      <p class="lede">PANCKDIGIT réunit vos finances, vos ventes, votre marketing et vos objectifs dans un seul espace, et vous dit chaque jour quoi faire pour avancer.</p>
+      <div class="hero-actions">
+        <a href="inscription.html" class="btn btn-primary">Commencer gratuitement</a>
+        <a href="fonctionnalites.html" class="btn btn-ghost">Découvrir PANCKDIGIT</a>
+      </div>
+      <div class="hero-meta">
+        <div><strong>6 modules</strong><span>connectés entre eux</span></div>
+        <div><strong>+2 400</strong><span>entrepreneurs actifs</span></div>
+        <div><strong>4.8/5</strong><span>satisfaction moyenne</span></div>
+      </div>
+    </div>
+
+    <div class="hero-visual">
+      <div class="dash">
+        <div class="dash-bar">
+          <div class="dash-brand">
+            <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="32" height="32" rx="9" fill="url(#g2)"/><path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16.5" r="2.1" fill="white"/><defs><linearGradient id="g2" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs></svg>
+            PANCKDIGIT
+          </div>
+          <div class="dash-title">Tableau de bord</div>
+          <div class="dash-icons">
+            <span class="dot" aria-hidden="true">
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M12 2a5 5 0 00-5 5v4l-2 4h14l-2-4V7a5 5 0 00-5-5z" stroke="#565F78" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            </span>
+            <span class="avatar" aria-hidden="true"></span>
+          </div>
+        </div>
+        <div class="dash-body">
+          <div class="dash-side">
+            <div class="item active"><span class="ico"><svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/></svg></span>Tableau de bord</div>
+            <div class="item"><span class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M3 17l5-5 4 4 8-8" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></span>ProfitMax</div>
+            <div class="item"><span class="ico"><svg viewBox="0 0 24 24" fill="none"><path d="M11 4h2l6 6v10H5V10z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></span>AdGenius</div>
+            <div class="item"><span class="ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.7"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>SalesCoach</div>
+            <div class="item"><span class="ico"><svg viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>Paramètres</div>
+          </div>
+          <div class="dash-main">
+            <div class="dash-stats">
+              <div class="stat-card"><div class="label">Revenu mensuel (MRR)</div><div class="value">48 950 €<span class="delta">+8,2%</span></div></div>
+              <div class="stat-card"><div class="label">Profit net</div><div class="value">12 100 €<span class="delta">+15%</span></div></div>
+            </div>
+            <div class="chart-card">
+              <div class="chart-top"><span>Évolution mensuelle</span><span>+18,4% sur 6 mois</span></div>
+              <svg class="chart-svg" viewBox="0 0 320 100" preserveAspectRatio="none">
+                <path d="M0 78 L40 62 L80 70 L120 40 L160 52 L200 22 L240 34 L280 14 L320 24" fill="none" stroke="#2F5CFF" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M0 78 L40 62 L80 70 L120 40 L160 52 L200 22 L240 34 L280 14 L320 24 L320 100 L0 100 Z" fill="url(#chartfill)" opacity="0.5"/>
+                <defs><linearGradient id="chartfill" x1="0" y1="0" x2="0" y2="100"><stop stop-color="#2F5CFF" stop-opacity="0.28"/><stop offset="1" stop-color="#2F5CFF" stop-opacity="0"/></linearGradient></defs>
+              </svg>
+            </div>
+         
+          </div>
+        </div>
+      </div>
+         <div class="ai-float">
+              <span class="ai-badge"><span class="ai-dot">IA</span>Action IA</span>
+              <p>Suggestion : augmentez le budget AdGenius de 15&nbsp;% sur votre campagne Instagram pour capter la demande du week-end.</p>
+              <a href="inscription.html" class="btn btn-primary btn-sm btn-block">Appliquer la suggestion</a>
+            </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROOF STRIP ============ -->
+<section class="section-tight">
+  <div class="container">
+    <div class="proof-strip">
+      <div><strong>6</strong><span>modules métier intégrés</span></div>
+      <div><strong>3h</strong><span>gagnées en moyenne / semaine</span></div>
+      <div><strong>+22%</strong><span>de rentabilité suivie de près</span></div>
+      <div><strong>1</strong><span>seul espace de pilotage</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PROBLEMS ============ -->
+<section class="section" id="problemes">
+  <div class="container">
+    <div class="section-head">
+      <span class="kicker">Le quotidien de l'entrepreneur</span>
+      <h2>Trop d'outils, trop peu de vision d'ensemble.</h2>
+      <p>Entre les tableurs de finances, les publicités qui tournent seules et les prospects qu'on relance trop tard, il devient difficile de savoir où concentrer son énergie.</p>
+    </div>
+    <div class="grid-3">
+      <div class="problem-card">
+        <span class="tag">Finances éclatées</span>
+        <h3>Les chiffres vivent dans dix endroits différents</h3>
+        <p>Factures, banque, tableur : la rentabilité réelle reste floue jusqu'à la fin du mois.</p>
+      </div>
+      <div class="problem-card">
+        <span class="tag">Marketing à l'aveugle</span>
+        <h3>Les campagnes tournent sans qu'on sache si elles rapportent</h3>
+        <p>Le budget publicitaire part sans lien clair avec les ventes qu'il génère vraiment.</p>
+      </div>
+      <div class="problem-card">
+        <span class="tag">Priorités floues</span>
+        <h3>Chaque jour commence sans savoir par où commencer</h3>
+        <p>Entre les prospects, les tâches et les objectifs, l'urgent prend toujours le pas sur l'important.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SOLUTION ============ -->
+<section class="section section-alt section-border-top">
+  <div class="container">
+    <div class="split">
+      <div>
+        <span class="kicker">La solution</span>
+        <h2>Un seul espace pour piloter toute votre activité.</h2>
+        <p style="color:var(--ink-soft); font-size:16px;">PANCKDIGIT connecte vos finances, vos ventes, votre marketing et vos objectifs, puis s'appuie sur l'IA pour transformer ces données en actions concrètes à mener chaque jour.</p>
+        <ul class="check-list">
+          <li><span class="check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Toutes vos données réunies au même endroit</li>
+          <li><span class="check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Des recommandations concrètes, pas seulement des chiffres</li>
+          <li><span class="check"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Une vue claire de vos objectifs et de ce qu'il reste à faire</li>
+        </ul>
+      </div>
+      <div class="split-visual">
+        <div class="panel">
+          <div class="goal-card">
+            <div class="goal-ring">
+              <svg viewBox="0 0 120 120">
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#E4E9F3" stroke-width="12"/>
+                <circle cx="60" cy="60" r="50" fill="none" stroke="#2F5CFF" stroke-width="12" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="88" transform="rotate(-90 60 60)"/>
+              </svg>
+              <div class="ring-value"><strong>72%</strong><span>atteint</span></div>
+            </div>
+            <div class="goal-meta">
+              <div class="label">Objectif mensuel</div>
+              <div class="amount">50 000 €</div>
+              <div class="row"><span>Progression</span><span>72 %</span></div>
+              <div class="row"><span>Actions restantes</span><span>3</span></div>
+              <div class="row"><span>Performance  </span><span>+24 %</span></div>
+              <div class="row"><span>Budget consommé </span><span>68 %</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FEATURES / MODULES ============ -->
+<section class="section" id="fonctionnalites">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Nos modules intégrés</span>
+      <h2>Six modules, une seule activité à piloter.</h2>
+      <p>Chaque module couvre une partie clé de votre entreprise et alimente les recommandations de l'IA.</p>
+    </div>
+    <div class="grid-3">
+      <div class="card">
+        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M3 17l5-5 4 4 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 8h5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>ProfitMax</h3>
+        <p>Suivez vos revenus, vos dépenses et votre rentabilité réelle en temps réel, sans tableur.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M11 4h2l6 6v10H5V10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9 14h6M9 17h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3>AdGenius</h3>
+        <p>Lancez et ajustez vos campagnes publicitaires avec des recommandations de budget guidées par l'IA.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.8"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3>SalesCoach</h3>
+        <p>Priorisez vos prospects et suivez votre taux de conversion pour ne plus laisser filer une vente.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+        <h3>Goal2Business</h3>
+        <p>Transformez vos objectifs mensuels en un plan d'actions concret, étape par étape.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.2 5.6L20 11l-5.8 2.4L12 19l-2.2-5.6L4 11l5.8-2.4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></div>
+        <h3>BusinessMentor AI</h3>
+        <p>Un copilote qui analyse vos données et vous alerte avant qu'un problème ne devienne coûteux.</p>
+      </div>
+      <div class="card">
+        <div class="card-icon"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l2-7 4 14 2-7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+        <h3>Action Planner</h3>
+        <p>Une liste d'actions quotidiennes, classées par priorité, pour savoir exactement par où commencer.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ AI SECTION (dark) ============ -->
+<section class="section section-dark">
+  <div class="container">
+    <div class="split reverse">
+      <div>
+        <span class="kicker" style="color:#9DB4FF;">Intelligence artificielle</span>
+        <h2>Une IA qui comprend votre activité, pas seulement vos questions.</h2>
+        <p style="color:#B7BEDB; font-size:16px; margin-bottom:28px;">BusinessMentor AI analyse en continu vos données financières, commerciales et marketing pour transformer les chiffres en décisions.</p>
+        <ul class="ai-capabilities">
+          <li>
+            <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2v4M12 18v4M4 12H2M22 12h-2M5 5l2 2M17 17l2 2M19 5l-2 2M7 17l-2 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/></svg></span>
+            <div><strong>Identifier les problèmes</strong><span>Repère les baisses de marge ou de conversion avant qu'elles ne s'aggravent.</span></div>
+          </li>
+          <li>
+            <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l2-7 4 14 2-7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+            <div><strong>Recommander des actions</strong><span>Propose la prochaine étape la plus utile, pas une liste de statistiques.</span></div>
+          </li>
+          <li>
+            <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M11 4h2l6 6v10H5V10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+            <div><strong>Améliorer vos campagnes</strong><span>Ajuste automatiquement les budgets publicitaires selon leur performance réelle.</span></div>
+          </li>
+          <li>
+            <span class="ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+            <div><strong>Prioriser vos tâches</strong><span>Classe vos actions du jour selon leur impact réel sur votre activité.</span></div>
+          </li>
+        </ul>
+      </div>
+      <div class="split-visual">
+        <div class="panel" style="background:#151B3D; border-color:rgba(255,255,255,.1);">
+          <div class="ai-float" style="position:static; width:100%; background:#1B2247; border-color:rgba(255,255,255,.12);">
+            <span class="ai-badge" style="background:rgba(157,180,255,.15); color:#C7D2FF;"><span class="ai-dot">IA</span>Analyse en cours</span>
+            <p style="color:#C7D2FF;">Vos dépenses publicitaires ont augmenté de 12&nbsp;% cette semaine, mais votre taux de conversion a baissé de 3&nbsp;%.</p>
+           <a href="inscription.html" class="btn btn-light btn-sm btn-block">Voir la recommandation</a>
+          </div>
+          <div style="margin-top:16px; display:flex; gap:10px;">
+            <div class="stat-card" style="flex:1; background:#1B2247; border-color:rgba(255,255,255,.12);"><div class="label" style="color:#8991A8;">Score de rentabilité</div><div class="value" style="color:#fff;">82/100</div></div>
+            <div class="stat-card" style="flex:1; background:#1B2247; border-color:rgba(255,255,255,.12);"><div class="label" style="color:#8991A8;">Alertes actives</div><div class="value" style="color:#fff;">2</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TODAY / QUE DOIS-JE FAIRE ============ -->
+<section class="section section-alt section-border-top">
+  <div class="container">
+    <div class="split">
+      <div>
+        <span class="kicker">Chaque matin</span>
+        <h2>« Que dois-je faire aujourd'hui&nbsp;? »</h2>
+        <p style="color:var(--ink-soft); font-size:16px;">PANCKDIGIT ne se contente pas d'afficher des chiffres. Il transforme votre activité en une liste claire d'actions, classées par priorité, pour que chaque journée commence avec une direction précise.</p>
+      </div>
+      <div class="split-visual">
+        <div class="panel">
+          <div class="today-list">
+            <div class="today-item">
+              <span class="num">01</span>
+              <div class="body"><strong>Relancer 4 prospects prioritaires</strong><span>SalesCoach · en attente depuis 3 jours</span></div>
+              <span class="priority high">Urgent</span>
+            </div>
+            <div class="today-item">
+              <span class="num">02</span>
+              <div class="body"><strong>Vérifier la campagne Instagram</strong><span>AdGenius · budget en baisse de performance</span></div>
+              <span class="priority mid">Important</span>
+            </div>
+            <div class="today-item">
+              <span class="num">03</span>
+              <div class="body"><strong>Optimiser une dépense récurrente</strong><span>ProfitMax · abonnement sous-utilisé détecté</span></div>
+              <span class="priority mid">Important</span>
+            </div>
+            <div class="today-item">
+              <span class="num">04</span>
+              <div class="body"><strong>Avancer sur l'objectif du mois</strong><span>Goal2Business · 72 % atteint</span></div>
+              <span class="priority low">Planifié</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW IT WORKS ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Comment ça fonctionne</span>
+      <h2>De l'inscription aux premières recommandations, en quelques minutes.</h2>
+    </div>
+    <div class="steps">
+      <div class="step-card"><div class="step-num">01</div><h3>Créez votre compte</h3><p>Inscrivez-vous gratuitement, sans carte bancaire requise.</p></div>
+      <div class="step-card"><div class="step-num">02</div><h3>Configurez votre activité</h3><p>Renseignez votre secteur, vos objectifs et vos outils actuels.</p></div>
+      <div class="step-card"><div class="step-num">03</div><h3>Analysez vos données</h3><p>Connectez vos finances, ventes et campagnes en quelques clics.</p></div>
+      <div class="step-card"><div class="step-num">04</div><h3>Recevez vos recommandations</h3><p>L'IA identifie ce qui compte vraiment pour votre entreprise.</p></div>
+      <div class="step-card"><div class="step-num">05</div><h3>Passez à l'action</h3><p>Suivez votre liste d'actions et mesurez les résultats.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ BENEFITS ============ -->
+<section class="section section-alt section-border-top">
+  <div class="container">
+    <div class="split">
+      <div class="section-head" style="margin-bottom:0;">
+        <span class="kicker">Bénéfices</span>
+        <h2>Ce que change PANCKDIGIT dans votre quotidien.</h2>
+        <p>Des résultats concrets, sans promesse irréaliste : plus de clarté, moins de temps perdu.</p>
+      </div>
+      <div>
+        <div class="benefit-row">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7-10-7-10-7z" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.8"/></svg></span>
+          <div><h3>Une meilleure visibilité</h3><p>Toutes vos données réunies dans une seule vue, actualisée en continu.</p></div>
+        </div>
+        <div class="benefit-row">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l2-7 4 14 2-7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <div><h3>Un suivi financier plus fiable</h3><p>Revenus, dépenses et rentabilité toujours à jour, sans ressaisie.</p></div>
+        </div>
+        <div class="benefit-row">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <div><h3>Des priorités plus claires</h3><p>Une liste d'actions quotidienne pour ne plus se disperser.</p></div>
+        </div>
+        <div class="benefit-row">
+          <span class="ico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M12 7v5l3.5 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <div><h3>Un vrai gain de temps</h3><p>En moyenne 3 heures libérées chaque semaine sur le suivi administratif.</p></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TESTIMONIALS ============ -->
+<section class="section">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Témoignages</span>
+      <h2>Ce qu'en disent les premiers utilisateurs.</h2>
+    </div>
+    <div class="grid-3">
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>« Je vois enfin ma rentabilité réelle en un coup d'œil. Fini les tableurs mis à jour une fois par mois. »</blockquote>
+        <div class="testi-person"><span class="testi-avatar">SL</span><div><strong>Sarah L.</strong><span>Fondatrice, boutique en ligne</span></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>« La liste d'actions du jour a changé ma façon de commencer mes journées. Je ne me disperse plus. »</blockquote>
+        <div class="testi-person"><span class="testi-avatar">BM</span><div><strong>Ben M.</strong><span>Consultant indépendant</span></div></div>
+      </div>
+      <div class="testi-card">
+        <div class="testi-stars">★★★★☆</div>
+        <blockquote>« AdGenius m'a permis d'ajuster mon budget publicitaire sans passer des heures à analyser des rapports. »</blockquote>
+        <div class="testi-person"><span class="testi-avatar">NK</span><div><strong>Nadia K.</strong><span>Créatrice de marque</span></div></div>
+      </div>
+    </div>
+    <p class="demo-note">Témoignages de démonstration — remplaçables par de vrais retours clients.</p>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section section-alt section-border-top" id="tarifs">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Tarifs</span>
+      <h2>Un tarif simple, qui grandit avec votre activité.</h2>
+      <p>Commencez gratuitement, passez au niveau supérieur quand vous en avez besoin.</p>
+    </div>
+
+    <div class="pricing-toggle">
+      <span class="active">Mensuel</span>
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Basculer entre facturation mensuelle et annuelle"></button>
+      <span>Annuel <span class="save-badge">-20%</span></span>
+    </div>
+
+    <div class="pricing-grid">
+      <div class="price-card">
+        <div class="price-plan-name">Free</div>
+        <p class="price-desc">Pour tester PANCKDIGIT et démarrer votre suivi.</p>
+        <div class="price-amount" data-monthly="0 €" data-annual="0 €">0 €<span>/mois</span></div>
+        <ul class="price-feat">
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>1 module actif</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Suivi financier de base</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Liste d'actions du jour</li>
+        </ul>
+        <a href="inscription.html" class="btn btn-ghost btn-block">Commencer gratuitement</a>
+      </div>
+
+      <div class="price-card featured">
+        <span class="price-badge">Le plus choisi</span>
+        <div class="price-plan-name">Premium</div>
+        <p class="price-desc">Pour les entrepreneurs qui veulent tout piloter au même endroit.</p>
+        <div class="price-amount" data-monthly="29 €" data-annual="23 €">29 €<span>/mois</span></div>
+        <ul class="price-feat">
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>6 modules inclus</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Recommandations IA illimitées</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Suivi des objectifs avancé</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Support prioritaire</li>
+        </ul>
+        <a href="inscription.html" class="btn btn-light btn-block">Commencer gratuitement</a>
+      </div>
+
+      <div class="price-card">
+        <div class="price-plan-name">Business</div>
+        <p class="price-desc">Pour les équipes et les activités en forte croissance.</p>
+        <div class="price-amount" data-monthly="79 €" data-annual="63 €">79 €<span>/mois</span></div>
+        <ul class="price-feat">
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tout Premium inclus</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Jusqu'à 5 membres d'équipe</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Accès API et exports avancés</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Accompagnement dédié</li>
+        </ul>
+        <a href="inscription.html" class="btn btn-ghost btn-block">Commencer gratuitement</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ ============ -->
+<section class="section" id="faq">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Questions fréquentes</span>
+      <h2>Tout ce qu'il faut savoir avant de commencer.</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Qu'est-ce que PANCKDIGIT&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">PANCKDIGIT est une plateforme qui centralise la gestion financière, les ventes, le marketing et les objectifs d'une entreprise, avec des recommandations générées par l'IA pour savoir quoi faire au quotidien.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">À qui s'adresse PANCKDIGIT&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Aux entrepreneurs, freelances, e-commerçants et petites entreprises qui veulent piloter leur activité sans jongler entre plusieurs outils.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Existe-t-il une version gratuite&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, le plan Free permet de démarrer avec un module actif et le suivi financier de base, sans carte bancaire.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Comment fonctionne l'IA&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">BusinessMentor AI analyse vos données financières, commerciales et marketing pour identifier les problèmes et proposer des actions concrètes classées par priorité.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Puis-je suivre mes revenus et dépenses&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, le module ProfitMax suit vos revenus, vos dépenses et votre rentabilité en temps réel.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Puis-je utiliser PANCKDIGIT depuis mon téléphone&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, PANCKDIGIT est entièrement responsive et fonctionne sur mobile, tablette et ordinateur.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Puis-je changer de formule&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, vous pouvez changer de formule à tout moment depuis votre espace de facturation, sans engagement.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FINAL CTA ============ -->
+<section class="section">
+  <div class="container">
+    <div class="cta-final">
+      <h2>Prêt à piloter votre entreprise avec plus de clarté&nbsp;?</h2>
+      <p>Rejoignez PANCKDIGIT gratuitement et recevez vos premières recommandations en quelques minutes.</p>
+      <div class="hero-actions">
+        <a href="inscription.html" class="btn btn-light">Commencer gratuitement</a>
+        <a href="fonctionnalites.html" class="btn btn-ghost">Découvrir PANCKDIGIT</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="32" height="32" rx="9" fill="url(#g3)"/><path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16.5" r="2.1" fill="white"/><defs><linearGradient id="g3" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs></svg>
+          PANCKDIGIT
+        </a>
+        <p>Le copilote digital des entrepreneurs, freelances et petites entreprises qui veulent piloter leur activité avec clarté.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produit</h4>
+        <ul>
+          <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+          <li><a href="tarifs.html">Tarifs</a></li>
+          
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="faq.html">Centre d'aide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="Confidentialite.html">Confidentialité</a></li>
+          <li><a href="condition.html">Conditions d'utilisation</a></li>
+          <li><a href="mention.html">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PANCKDIGIT. Tous droits réservés.</span>
+      <div class="footer-social">
+        <a href="https://linkedin.com" aria-label="LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9z"/></svg></a>
+        <a href="https://x.com" aria-label="X"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h6.9l4.8 6.3zm-1.2 18h1.9L7.4 4H5.4z"/></svg></a>
+        <a href="https://instagram.com" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

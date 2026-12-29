@@ -1,0 +1,375 @@
+/* =========================================================
+   PANCKDIGIT — a-propos.css
+   Styles spécifiques à la page « À propos de nous ».
+   Ce fichier s'appuie sur les tokens, la typographie, les
+   boutons, le header et le footer déjà définis dans
+   css/style.css (chargé avant celui-ci) afin de garantir une
+   cohérence parfaite avec le reste du site, sans dupliquer
+   ce qui existe déjà.
+   ========================================================= */
+
+/* =========================================================
+   Lien de navigation actif (header)
+   ========================================================= */
+.nav-desktop a[aria-current="page"],
+.mobile-nav a[aria-current="page"] {
+  color: var(--blue-600);
+}
+
+/* =========================================================
+   Hero — À propos
+   ========================================================= */
+.about-hero { padding: 84px 0 96px; overflow: hidden; }
+.about-hero .container {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: 56px;
+  align-items: center;
+}
+.about-hero-copy .eyebrow { display: block; margin-bottom: 18px; }
+.about-hero-copy h1 { margin-bottom: 20px; }
+.about-hero-copy p { font-size: 1.05rem; }
+
+/* Visuel : mini pipeline produit (Données → Analyse → Recommandation → Action) */
+.about-hero-visual {
+  background: var(--surface-0);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 28px;
+}
+.about-pipeline { display: flex; flex-direction: column; gap: 0; }
+.about-pipeline-step {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  padding: 14px 4px;
+}
+.about-pipeline-step .step-icon {
+  width: 38px; height: 38px; flex-shrink: 0;
+  border-radius: 11px;
+  background: var(--blue-50);
+  display: flex; align-items: center; justify-content: center;
+}
+.about-pipeline-step .step-icon svg { width: 18px; height: 18px; color: var(--blue-600); }
+.about-pipeline-step .step-text .step-label { font-size: 0.72rem; font-weight: 700; letter-spacing: 0.03em; color: var(--ink-300); margin-bottom: 2px; }
+.about-pipeline-step .step-text .step-name { font-family: var(--font-display); font-weight: 600; font-size: 0.98rem; color: var(--ink-900); }
+.about-pipeline-connector {
+  width: 1.5px;
+  height: 22px;
+  background: var(--border);
+  margin-left: 23px;
+}
+
+/* =========================================================
+   Pourquoi PANCKDIGIT existe
+   ========================================================= */
+.about-why { padding: 96px 0; background: var(--surface-50); }
+.about-why .container { max-width: 780px; }
+.about-why .section-head { margin-bottom: 28px; }
+.about-why p { font-size: 1.02rem; max-width: none; margin-bottom: 18px; }
+.about-why .pull-line {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.2rem;
+  color: var(--ink-900);
+  border-left: 3px solid var(--blue-600);
+  padding-left: 18px;
+  margin: 28px 0;
+}
+
+/* =========================================================
+   Notre mission — 4 étapes
+   ========================================================= */
+.mission { padding: 96px 0; }
+.mission-intro { max-width: 680px; margin-bottom: 48px; }
+.mission-intro p { font-size: 1.05rem; }
+.mission-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 16px;
+}
+.mission-card {
+  background: var(--surface-0);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 26px 22px;
+}
+.mission-card .mission-num {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--blue-600);
+  background: var(--blue-50);
+  width: 32px; height: 32px;
+  border-radius: 50%;
+  display: flex; align-items: center; justify-content: center;
+  margin-bottom: 18px;
+}
+.mission-card h3 { margin-bottom: 8px; }
+.mission-card p { font-size: 0.92rem; }
+
+/* =========================================================
+   Notre vision
+   ========================================================= */
+.vision { padding: 96px 0; background: var(--surface-50); }
+.vision .container {
+  max-width: 820px;
+  text-align: center;
+}
+.vision .eyebrow { display: block; margin-bottom: 16px; }
+.vision h2 { margin-bottom: 22px; }
+.vision p { font-size: 1.08rem; margin: 0 auto; }
+
+/* =========================================================
+   Pour qui nous construisons
+   ========================================================= */
+.audience { padding: 96px 0; }
+.audience-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.audience-card {
+  background: var(--surface-0);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 26px 24px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.audience-card:hover { border-color: var(--blue-100); box-shadow: var(--shadow-sm); }
+.audience-card .num {
+  font-family: var(--font-display);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--blue-600);
+  display: block;
+  margin-bottom: 14px;
+}
+.audience-card h3 { margin-bottom: 8px; }
+.audience-card p { font-size: 0.9rem; margin-bottom: 10px; }
+.audience-card .audience-help {
+  font-size: 0.85rem;
+  color: var(--ink-700);
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+.audience-card .audience-help strong { color: var(--blue-600); font-weight: 600; }
+
+/* =========================================================
+   Notre philosophie produit
+   ========================================================= */
+.philosophy { padding: 96px 0; background: var(--surface-50); }
+.philosophy-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+.philosophy-card {
+  background: var(--surface-0);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 28px 26px;
+  display: flex;
+  gap: 18px;
+}
+.philosophy-card .principle-num {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 1.3rem;
+  color: var(--blue-100);
+  flex-shrink: 0;
+  line-height: 1;
+}
+.philosophy-card h3 { margin-bottom: 8px; }
+.philosophy-card p { font-size: 0.92rem; }
+
+/* =========================================================
+   Comment nous pensons le produit — workflow
+   ========================================================= */
+.workflow { padding: 96px 0; }
+.workflow-head { text-align: center; max-width: 640px; margin: 0 auto 56px; }
+.workflow-diagram {
+  display: flex;
+  align-items: stretch;
+  justify-content: center;
+  gap: 0;
+  flex-wrap: wrap;
+}
+.workflow-step {
+  flex: 1 1 170px;
+  max-width: 200px;
+  background: var(--surface-0);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px 18px;
+  text-align: center;
+  position: relative;
+}
+.workflow-step .workflow-icon {
+  width: 46px; height: 46px;
+  border-radius: 13px;
+  background: var(--blue-50);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 16px;
+}
+.workflow-step .workflow-icon svg { width: 22px; height: 22px; color: var(--blue-600); }
+.workflow-step h3 { font-size: 1rem; margin-bottom: 6px; }
+.workflow-step p { font-size: 0.85rem; margin: 0 auto; }
+.workflow-arrow {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  flex-shrink: 0;
+  color: var(--ink-300);
+}
+.workflow-arrow svg { width: 20px; height: 20px; }
+
+@media (max-width: 900px) {
+  .workflow-diagram { flex-direction: column; align-items: center; }
+  .workflow-step { max-width: 320px; width: 100%; }
+  .workflow-arrow { width: auto; height: 28px; }
+  .workflow-arrow svg { transform: rotate(90deg); }
+}
+
+/* =========================================================
+   Nos valeurs
+   ========================================================= */
+.values { padding: 96px 0; background: var(--surface-50); }
+.values-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 16px;
+}
+.value-card {
+  background: var(--surface-0);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 24px 22px;
+}
+.value-card .value-name {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: var(--blue-600);
+  margin-bottom: 10px;
+}
+.value-card p { font-size: 0.9rem; }
+
+/* =========================================================
+   Notre approche de l'IA
+   ========================================================= */
+.ai-approach { padding: 96px 0; }
+.ai-approach .container { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+.ai-approach-list { display: flex; flex-direction: column; gap: 18px; }
+.ai-approach-item { display: flex; gap: 14px; }
+.ai-approach-item .icon-wrap {
+  width: 36px; height: 36px; flex-shrink: 0; border-radius: 10px;
+  background: var(--blue-50); display: flex; align-items: center; justify-content: center;
+}
+.ai-approach-item .icon-wrap svg { width: 18px; height: 18px; color: var(--blue-600); }
+.ai-approach-item h3 { font-size: 0.98rem; margin-bottom: 4px; }
+.ai-approach-item p { font-size: 0.88rem; }
+
+.ai-disclaimer {
+  background: var(--ink-900);
+  border-radius: var(--radius-md);
+  padding: 28px 26px;
+  color: #fff;
+}
+.ai-disclaimer .eyebrow { color: var(--blue-500); display: block; margin-bottom: 12px; }
+.ai-disclaimer p { color: rgba(255,255,255,0.82); font-size: 0.94rem; margin-bottom: 12px; }
+.ai-disclaimer p:last-child { margin-bottom: 0; }
+.ai-disclaimer .ai-formula {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: #fff;
+  margin-top: 18px;
+  padding-top: 18px;
+  border-top: 1px solid rgba(255,255,255,0.15);
+}
+
+/* =========================================================
+   Notre engagement
+   ========================================================= */
+.engagement { padding: 96px 0; background: var(--surface-50); }
+.engagement .container { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
+.engagement-list { display: flex; flex-direction: column; gap: 14px; }
+.engagement-item { display: flex; align-items: flex-start; gap: 12px; }
+.engagement-item svg { width: 18px; height: 18px; color: var(--green-600); flex-shrink: 0; margin-top: 3px; }
+.engagement-item span { font-size: 0.95rem; color: var(--ink-900); font-weight: 500; }
+
+/* =========================================================
+   Notre ambition
+   ========================================================= */
+.ambition { padding: 96px 0; }
+.ambition .container { max-width: 760px; text-align: center; }
+.ambition .eyebrow { display: block; margin-bottom: 16px; }
+.ambition h2 { margin-bottom: 24px; }
+.ambition p { font-size: 1.08rem; margin: 0 auto 16px; }
+
+/* =========================================================
+   Évolution de PANCKDIGIT
+   ========================================================= */
+.roadmap { padding: 96px 0; background: var(--surface-50); }
+.roadmap-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.roadmap-card {
+  background: var(--surface-0);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 26px 24px;
+}
+.roadmap-card.current { border-color: var(--blue-600); box-shadow: var(--shadow-sm); }
+.roadmap-tag {
+  display: inline-block;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.03em;
+  color: var(--blue-700);
+  background: var(--blue-50);
+  padding: 4px 10px;
+  border-radius: 20px;
+  margin-bottom: 14px;
+}
+.roadmap-card h3 { margin-bottom: 8px; }
+.roadmap-card p { font-size: 0.9rem; }
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width: 1024px) {
+  .about-hero .container { grid-template-columns: 1fr; }
+  .about-hero-visual { max-width: 480px; margin: 0 auto; }
+  .mission-grid { grid-template-columns: repeat(2, 1fr); }
+  .audience-grid { grid-template-columns: repeat(2, 1fr); }
+  .philosophy-grid { grid-template-columns: 1fr; }
+  .values-grid { grid-template-columns: repeat(2, 1fr); }
+  .ai-approach .container,
+  .engagement .container { grid-template-columns: 1fr; }
+  .roadmap-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 640px) {
+  .about-hero,
+  .about-why,
+  .mission,
+  .vision,
+  .audience,
+  .philosophy,
+  .workflow,
+  .values,
+  .ai-approach,
+  .engagement,
+  .ambition,
+  .roadmap {
+    padding-top: 64px;
+    padding-bottom: 64px;
+  }
+  .mission-grid,
+  .audience-grid,
+  .values-grid { grid-template-columns: 1fr; }
+  .about-pipeline-step { padding: 12px 2px; }
+}

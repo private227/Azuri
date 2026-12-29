@@ -1,0 +1,436 @@
+/* =========================================================
+   PANCKDIGIT — Page Contact
+   Étend le Design System (style.css). Composition pensée
+   comme un "workspace" applicatif, pas comme une landing page :
+   densité maîtrisée, formulaire au centre de gravité.
+   ========================================================= */
+
+/* ---------- Hero compact ---------- */
+.contact-hero {
+  padding: 44px 0 8px;
+}
+.contact-hero .kicker { margin-bottom: 12px; }
+.contact-hero h1 {
+  font-size: clamp(32px, 4vw, 46px);
+  max-width: 620px;
+  margin-bottom: 12px;
+}
+.contact-hero p {
+  font-size: 16px;
+  color: var(--ink-soft);
+  max-width: 520px;
+}
+
+/* ---------- Workspace : grille info + formulaire ---------- */
+.contact-workspace {
+  padding: 40px 0 56px;
+}
+.workspace-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.65fr);
+  gap: 32px;
+  align-items: start;
+}
+@media (max-width: 980px) {
+  .workspace-grid { grid-template-columns: 1fr; gap: 28px; }
+  /* Le formulaire doit apparaître rapidement sur mobile */
+  .contact-form-panel { order: 1; }
+  .contact-info { order: 2; }
+}
+
+/* ---------- Colonne informations (légère, ne domine jamais) ---------- */
+.contact-info {
+  padding-top: 6px;
+}
+.contact-info h2 {
+  font-size: 21px;
+  margin-bottom: 8px;
+}
+.contact-info-lede {
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  margin-bottom: 22px;
+  max-width: 340px;
+}
+
+.reason-list {
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  background: var(--bg-alt);
+  overflow: hidden;
+  margin-bottom: 24px;
+}
+.reason-row {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px 16px;
+  background: transparent;
+  border: none;
+  border-bottom: 1px solid var(--line);
+  text-align: left;
+  font-family: inherit;
+  transition: background .15s ease, padding-left .15s ease;
+}
+.reason-list li:last-child .reason-row { border-bottom: none; }
+.reason-dot {
+  width: 6px; height: 6px;
+  border-radius: 50%;
+  background: var(--line-strong);
+  flex-shrink: 0;
+  transition: background .15s ease;
+}
+.reason-num {
+  font-family: var(--font-head);
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-faint);
+  flex-shrink: 0;
+  width: 18px;
+}
+.reason-label {
+  flex: 1;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--ink);
+}
+.reason-arrow {
+  color: var(--ink-faint);
+  flex-shrink: 0;
+  opacity: 0;
+  transform: translateX(-4px);
+  transition: opacity .15s ease, transform .15s ease, color .15s ease;
+}
+.reason-row:hover {
+  background: var(--primary-tint);
+  padding-left: 20px;
+}
+.reason-row:hover .reason-dot { background: var(--primary); }
+.reason-row:hover .reason-label,
+.reason-row:hover .reason-num { color: var(--primary-deep); }
+.reason-row:hover .reason-arrow { opacity: 1; transform: translateX(0); color: var(--primary); }
+.reason-row:focus-visible { outline-offset: -2px; }
+.reason-row.is-selected { background: var(--primary-tint); }
+.reason-row.is-selected .reason-dot { background: var(--primary); }
+.reason-row.is-selected .reason-label,
+.reason-row.is-selected .reason-num { color: var(--primary-deep); font-weight: 600; }
+
+.contact-help-box {
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  padding: 16px 18px;
+  margin-bottom: 20px;
+}
+.help-eyebrow {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--ink);
+  margin-bottom: 4px;
+}
+.help-text {
+  font-size: 13.5px;
+  color: var(--ink-soft);
+  margin-bottom: 10px;
+  line-height: 1.5;
+}
+.help-link {
+  font-size: 13.5px;
+  font-weight: 600;
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.help-link:hover { color: var(--primary-dark); }
+
+.back-home-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 13.5px;
+  font-weight: 500;
+  color: var(--ink-faint);
+  transition: color .15s ease;
+}
+.back-home-link:hover { color: var(--ink); }
+
+/* ---------- Panneau formulaire (pièce maîtresse) ---------- */
+.contact-form-panel {
+  background: #fff;
+  border: 1px solid var(--line);
+  border-radius: var(--r-lg);
+  box-shadow: var(--shadow-card);
+  padding: 32px 36px 36px;
+}
+@media (max-width: 560px) {
+  .contact-form-panel { padding: 24px 20px 28px; }
+}
+
+.form-head { margin-bottom: 24px; }
+.form-head h2 { font-size: 22px; margin-bottom: 6px; }
+.form-head p { font-size: 14.5px; color: var(--ink-soft); }
+
+.contact-form { display: flex; flex-direction: column; gap: 18px; }
+
+.field-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+}
+@media (max-width: 560px) {
+  .field-row { grid-template-columns: 1fr; gap: 18px; }
+}
+
+.field { display: flex; flex-direction: column; gap: 7px; }
+
+.field-label-row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+}
+
+.field label {
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--ink);
+}
+
+.field input[type="text"],
+.field input[type="email"],
+.field textarea,
+.select-wrap select {
+  width: 100%;
+  padding: 13px 15px;
+  border-radius: 10px;
+  border: 1px solid var(--line-strong);
+  background: var(--bg);
+  font-family: inherit;
+  font-size: 14.5px;
+  color: var(--ink);
+  transition: border-color .18s ease, box-shadow .18s ease, background .18s ease;
+}
+.field input[type="text"],
+.field input[type="email"] { height: 50px; }
+
+.field input::placeholder,
+.field textarea::placeholder { color: var(--ink-faint); }
+
+.field input:hover,
+.field textarea:hover,
+.select-wrap select:hover {
+  border-color: var(--line-strong);
+  background: #fff;
+}
+.field input:focus,
+.field textarea:focus,
+.select-wrap select:focus {
+  outline: none;
+  border-color: var(--primary);
+  background: #fff;
+  box-shadow: 0 0 0 4px rgba(47,92,255,.10);
+}
+
+.field textarea {
+  min-height: 150px;
+  max-height: 260px;
+  resize: vertical;
+  line-height: 1.55;
+}
+
+.select-wrap { position: relative; }
+.select-wrap select {
+  appearance: none;
+  -webkit-appearance: none;
+  padding-right: 42px;
+  cursor: pointer;
+}
+.select-wrap select:invalid { color: var(--ink-faint); }
+.select-caret {
+  position: absolute;
+  right: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--ink-faint);
+  pointer-events: none;
+  transition: transform .18s ease, color .18s ease;
+}
+.select-wrap select:focus + .select-caret { color: var(--primary); }
+
+.char-counter {
+  font-size: 12px;
+  color: var(--ink-faint);
+  font-variant-numeric: tabular-nums;
+}
+.char-counter.is-near-limit { color: var(--warn); }
+.char-counter.is-at-limit { color: #C0392B; }
+
+/* Erreurs inline */
+.field input[aria-invalid="true"],
+.field textarea[aria-invalid="true"],
+.select-wrap select[aria-invalid="true"] {
+  border-color: #E4635A;
+  background: #FEF4F3;
+}
+.field input[aria-invalid="true"]:focus,
+.field textarea[aria-invalid="true"]:focus,
+.select-wrap select[aria-invalid="true"]:focus {
+  box-shadow: 0 0 0 4px rgba(228,99,90,.12);
+}
+.field-error {
+  display: none;
+  font-size: 12.5px;
+  color: #C0392B;
+  font-weight: 500;
+}
+.field-error.is-visible { display: block; }
+
+/* ---------- Bouton d'envoi ---------- */
+.form-submit-row { margin-top: 4px; }
+
+.btn-submit {
+  position: relative;
+  padding-left: 26px;
+  padding-right: 22px;
+}
+.btn-submit .btn-arrow {
+  transition: transform .18s ease;
+}
+.btn-submit:hover .btn-arrow { transform: translateX(3px); }
+.btn-submit:active { transform: translateY(1px); }
+.btn-submit:disabled {
+  opacity: .72;
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+.btn-submit .btn-spinner {
+  display: none;
+  width: 15px; height: 15px;
+  border-radius: 50%;
+  border: 2px solid rgba(255,255,255,.4);
+  border-top-color: #fff;
+  animation: contact-spin .7s linear infinite;
+}
+.btn-submit.is-loading .btn-label { opacity: .001; width: 0; overflow: hidden; }
+.btn-submit.is-loading .btn-arrow { display: none; }
+.btn-submit.is-loading .btn-spinner { display: inline-block; }
+.btn-submit.is-loading { gap: 0; }
+
+@keyframes contact-spin { to { transform: rotate(360deg); } }
+
+@media (max-width: 560px) {
+  .btn-submit { width: 100%; }
+}
+
+/* ---------- Microcopy + alerte globale ---------- */
+.form-microcopy {
+  font-size: 12.5px;
+  color: var(--ink-faint);
+  line-height: 1.6;
+}
+.form-microcopy a {
+  color: var(--ink-soft);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.form-microcopy a:hover { color: var(--primary); }
+
+.form-alert {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 13px 16px;
+  border-radius: var(--r-sm);
+  font-size: 13.5px;
+  line-height: 1.5;
+}
+.form-alert-error {
+  background: #FEF4F3;
+  color: #C0392B;
+  border: 1px solid #F5CFCB;
+}
+.form-alert-error svg { flex-shrink: 0; margin-top: 1px; }
+
+/* ---------- État succès ---------- */
+.form-success {
+  text-align: center;
+  padding: 28px 12px 12px;
+}
+.success-icon {
+  width: 50px; height: 50px;
+  border-radius: 50%;
+  background: var(--success-tint);
+  color: var(--success);
+  display: flex; align-items: center; justify-content: center;
+  margin: 0 auto 18px;
+}
+.form-success h3 { font-size: 19px; margin-bottom: 6px; }
+.form-success p { font-size: 14.5px; color: var(--ink-soft); margin-bottom: 20px; }
+
+/* ---------- Mini FAQ ---------- */
+.mini-faq {
+  padding: 8px 0 48px;
+}
+.mini-faq-inner {
+  max-width: 720px;
+  margin: 0 auto;
+  border-top: 1px solid var(--line);
+  padding-top: 32px;
+}
+.mini-faq h2 {
+  font-size: 17px;
+  text-align: center;
+  margin-bottom: 16px;
+  color: var(--ink-soft);
+  font-weight: 600;
+  font-family: var(--font-body);
+  letter-spacing: 0;
+}
+.mini-faq-list {
+  border: 1px solid var(--line);
+  border-radius: var(--r-md);
+  overflow: hidden;
+  background: var(--bg-alt);
+}
+.mini-faq-list li { border-bottom: 1px solid var(--line); }
+.mini-faq-list li:last-child { border-bottom: none; }
+.mini-faq-list a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 15px 20px;
+  font-size: 14.5px;
+  font-weight: 500;
+  color: var(--ink);
+  transition: background .15s ease, padding-left .15s ease;
+}
+.mini-faq-list a:hover { background: var(--bg); padding-left: 24px; }
+.mini-faq-arrow {
+  color: var(--ink-faint);
+  font-size: 15px;
+  transition: transform .15s ease, color .15s ease;
+}
+.mini-faq-list a:hover .mini-faq-arrow { transform: translateX(3px); color: var(--primary); }
+
+/* ---------- Lien discret pré-footer ---------- */
+.pre-footer-note {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  text-align: center;
+  padding-bottom: 40px;
+  font-size: 14px;
+  color: var(--ink-soft);
+}
+.pre-footer-note a {
+  font-weight: 600;
+  color: var(--primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+.pre-footer-note a:hover { color: var(--primary-dark); }

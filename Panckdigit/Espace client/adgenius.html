@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<title>Lancer une publicité | PANCKDIGIT</title>
+<meta name="description" content="Créez et configurez une campagne publicitaire étape par étape avec PANCKDIGIT.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="adgenius.css">
+</head>
+<body class="app-body">
+
+<div class="app-shell">
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar" id="sidebar" aria-label="Navigation de l'espace client">
+    <div class="sidebar-head">
+      <a href="dashbord.html" class="logo">
+        <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="url(#gA)"/>
+          <path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16.5" r="2.1" fill="white"/>
+          <defs><linearGradient id="gA" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs>
+        </svg>
+        <span class="logo-text">PANCKDIGIT</span>
+      </a>
+      <button type="button" class="sidebar-collapse-btn" id="sidebarCollapseBtn" aria-label="Réduire la barre latérale" aria-expanded="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="nav-group">
+        <span class="nav-group-label">Pilotage</span>
+        <a href="dashbord.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/></svg></span>
+          <span class="nav-label">Vue d'ensemble</span>
+        </a>
+        <a href="actions.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+          <path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </span>
+          <span class="nav-label">Actions du jour</span>
+          <span class="nav-badge">4</span>
+        </a>
+      </div>
+
+      <div class="nav-group">
+        <span class="nav-group-label">Activité</span>
+        <a href="finance.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 17l5-5 4 4 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 8h5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="nav-label">Finance</span>
+        </a>
+        <a href="ventes.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.7"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="nav-label">Ventes</span>
+        </a>
+        <a href="objectifs.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="nav-label">Objectifs</span>
+        </a>
+      </div>
+
+      <div class="nav-group">
+        <span class="nav-group-label">Croissance</span>
+        <a href="adgenius.html" class="nav-item is-active" aria-current="page">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M11 4h2l6 6v10H5V10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+          <span class="nav-label">Publicités</span>
+        </a>
+        <a href="businessmentor.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.2 5.6L20 11l-5.8 2.4L12 19l-2.2-5.6L4 11l5.8-2.4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+          <span class="nav-label">IA</span>
+        </a>
+        <a href="recommandations.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l2-7 4 14 2-7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="nav-label">Recommandations</span>
+          <span class="nav-badge">2</span>
+        </a>
+      </div>
+    </nav>
+
+    <div class="sidebar-foot">
+      <a href="notifications.html" class="nav-item">
+        <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2a5 5 0 00-5 5v4l-2 4h14l-2-4V7a5 5 0 00-5-5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+        <span class="nav-label">Notifications</span>
+        <span class="nav-badge">2</span>
+      </a>
+      <a href="parametres.html" class="nav-item">
+        <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/><path d="M19.4 13.5a1.7 1.7 0 000-3l1-1.7-1.7-1.7-1.7 1a1.7 1.7 0 00-3 0l-.3-2h-2.4l-.3 2a1.7 1.7 0 00-3 0l-1.7-1L4.6 8.8l1 1.7a1.7 1.7 0 000 3l-1 1.7 1.7 1.7 1.7-1a1.7 1.7 0 003 0l.3 2h2.4l.3-2a1.7 1.7 0 003 0l1.7 1 1.7-1.7z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span>
+        <span class="nav-label">Paramètres</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="app-main">
+
+    <!-- ============ TOPBAR ============ -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="sidebar-mobile-toggle" id="sidebarMobileToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sidebar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <div class="topbar-title">
+          <h1>Lancer une publicité</h1>
+          <span class="topbar-date">Assistant de création de campagne</span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <div class="dropdown">
+          <button type="button" class="icon-btn" id="notifBtn" aria-haspopup="true" aria-expanded="false" aria-label="Notifications">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2a5 5 0 00-5 5v4l-2 4h14l-2-4V7a5 5 0 00-5-5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <span class="badge-dot" aria-hidden="true"></span>
+          </button>
+          <div class="dropdown-panel" id="notifPanel">
+            <div class="dropdown-head">Notifications</div>
+            <div class="dropdown-list">
+              <div class="dropdown-item"><strong>Coût d'acquisition en hausse</strong>La campagne AdGenius coûte 18&nbsp;% plus cher cette semaine.<br><span class="time">Il y a 2&nbsp;h</span></div>
+              <div class="dropdown-item"><strong>Abonnement sous-utilisé</strong>Un abonnement récurrent semble peu utilisé ce mois-ci.<br><span class="time">Hier</span></div>
+            </div>
+            <div class="dropdown-foot"><a href="notifications.html">Voir toutes les notifications</a></div>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button type="button" class="user-menu-btn" id="userMenuBtn" aria-haspopup="true" aria-expanded="false">
+            <span class="user-avatar">SL</span>
+            <span class="user-name">Sarah L.</span>
+            <svg class="user-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-panel" id="userPanel" style="min-width:200px;">
+            <div class="dropdown-list">
+              <a class="dropdown-item" href="parametres.html">Paramètres du compte</a>
+              <a class="dropdown-item" href="tarifs.html">Gérer mon abonnement</a>
+              <a class="dropdown-item" href="../index.html">Déconnexion</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ CONTENU ============ -->
+    <main class="app-content">
+      <div class="content-inner content-inner-wizard">
+
+        <!-- ---- Barre de progression ---- -->
+        <div class="wizard-progress" id="wizardProgress" role="list" aria-label="Étapes de création de la campagne">
+          <div class="wizard-progress-mobile">
+            <span id="mobileStepLabel">Étape 1 sur 7 — Objectif</span>
+            <div class="wizard-progress-bar-track"><div class="wizard-progress-bar-fill" id="wizardProgressFill"></div></div>
+          </div>
+          <ol class="wizard-progress-list">
+            <li class="wp-step is-current" data-step="1" role="listitem"><span class="wp-dot">1</span><span class="wp-label">Objectif</span></li>
+            <li class="wp-step" data-step="2" role="listitem"><span class="wp-dot">2</span><span class="wp-label">Plateforme</span></li>
+            <li class="wp-step" data-step="3" role="listitem"><span class="wp-dot">3</span><span class="wp-label">Offre</span></li>
+            <li class="wp-step" data-step="4" role="listitem"><span class="wp-dot">4</span><span class="wp-label">Audience</span></li>
+            <li class="wp-step" data-step="5" role="listitem"><span class="wp-dot">5</span><span class="wp-label">Créatif</span></li>
+            <li class="wp-step" data-step="6" role="listitem"><span class="wp-dot">6</span><span class="wp-label">Budget</span></li>
+            <li class="wp-step" data-step="7" role="listitem"><span class="wp-dot">7</span><span class="wp-label">Vérification</span></li>
+          </ol>
+        </div>
+
+        <form id="wizardForm" class="wizard-shell" novalidate>
+
+          <!-- ===================================================
+               ÉTAPE 1 — OBJECTIF
+               =================================================== -->
+          <section class="wizard-step is-active" data-step-panel="1" aria-labelledby="step1Title">
+            <div class="wizard-step-head">
+              <h2 id="step1Title">Quel est votre objectif&nbsp;?</h2>
+              <p>Choisissez ce que vous souhaitez obtenir grâce à cette campagne.</p>
+            </div>
+            <div class="choice-grid" data-field="objective" role="radiogroup" aria-label="Objectif de la campagne">
+              <button type="button" class="choice-card" data-value="vente" role="radio" aria-checked="false">
+                <span class="choice-emoji" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <path d="M13.5 3.5c2.5 1 4.5 3.7 4.5 7 0 2.3-.9 4.4-2.4 5.9L12 20l-3.6-3.6C6.9 14.9 6 12.8 6 10.5c0-3.3 2-6 4.5-7a4.7 4.7 0 0 1 3 0z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                    <circle cx="12" cy="10" r="1.7" stroke="currentColor" stroke-width="1.5"/>
+                    <path d="M8.5 15.5L6 17l.5-3M15.5 15.5L18 17l-.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <strong>Vendre</strong>
+                <span>Générer des achats ou des commandes</span>
+              </button>
+              <button type="button" class="choice-card" data-value="prospects" role="radio" aria-checked="false">
+                <span class="choice-emoji" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.7"/>
+                    <path d="M5 20c1-4 4-6 7-6s6 2 7 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <strong>Obtenir des prospects</strong>
+                <span>Collecter des contacts intéressés</span>
+              </button>
+              <button type="button" class="choice-card" data-value="visites" role="radio" aria-checked="false">
+                <span class="choice-emoji" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.7"/>
+                    <path d="M3 12h18" stroke="currentColor" stroke-width="1.5" stroke-linecap="round"/>
+                    <path d="M12 3c2.5 2.5 3.8 6 3.8 9s-1.3 6.5-3.8 9c-2.5-2.5-3.8-6-3.8-9s1.3-6.5 3.8-9z" stroke="currentColor" stroke-width="1.5"/>
+                  </svg>
+                </span>
+                <strong>Générer des visites</strong>
+                <span>Envoyer des visiteurs vers votre site ou votre page</span>
+              </button>
+              <button type="button" class="choice-card" data-value="messages" role="radio" aria-checked="false">
+                <span class="choice-emoji" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <path d="M4 5.5A2.5 2.5 0 016.5 3h11A2.5 2.5 0 0120 5.5v8a2.5 2.5 0 01-2.5 2.5H10l-4.5 4v-4H6.5A2.5 2.5 0 014 13.5v-8z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  </svg>
+                </span>
+                <strong>Recevoir des messages</strong>
+                <span>Encourager les prospects à vous contacter</span>
+              </button>
+              <button type="button" class="choice-card" data-value="visibilite" role="radio" aria-checked="false">
+                <span class="choice-emoji" aria-hidden="true">
+                  <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                    <path d="M3 10v4a1 1 0 001 1h2l7 4V5L6 9H4a1 1 0 00-1 1z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                    <path d="M18 9.5a3 3 0 010 5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                    <path d="M20.3 7.5a6 6 0 010 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+                  </svg>
+                </span>
+                <strong>Développer la visibilité</strong>
+                <span>Faire découvrir votre marque ou votre offre</span>
+              </button>
+            </div>
+            <p class="field-error" data-error-for="objective" role="alert"></p>
+          </section>
+
+          <!-- ===================================================
+               ÉTAPE 2 — PLATEFORMES
+               =================================================== -->
+          <section class="wizard-step" data-step-panel="2" aria-labelledby="step2Title">
+            <div class="wizard-step-head">
+              <h2 id="step2Title">Où souhaitez-vous diffuser votre publicité&nbsp;?</h2>
+              <p>Sélectionnez les plateformes adaptées à votre campagne. <span class="badge-info">Préparation de campagne</span></p>
+            </div>
+            <div class="choice-grid choice-grid-platforms" data-field="platforms">
+              <button type="button" class="choice-card platform-card" data-value="facebook" aria-pressed="false">
+                <span class="platform-ico" style="background:#E9EFFF;color:#2F5CFF;">f</span>
+                <strong>Facebook</strong>
+              </button>
+              <button type="button" class="choice-card platform-card" data-value="instagram" aria-pressed="false">
+                <span class="platform-ico" style="background:#FDEEF7;color:#C22E8E;">IG</span>
+                <strong>Instagram</strong>
+              </button>
+              <button type="button" class="choice-card platform-card" data-value="tiktok" aria-pressed="false">
+                <span class="platform-ico" style="background:#EDEFF3;color:#10152B;">TT</span>
+                <strong>TikTok</strong>
+              </button>
+              <button type="button" class="choice-card platform-card" data-value="google" aria-pressed="false">
+                <span class="platform-ico" style="background:#FFF4DC;color:#B8471F;">G</span>
+                <strong>Google</strong>
+              </button>
+            </div>
+            <p class="field-error" data-error-for="platforms" role="alert"></p>
+            <p class="wizard-note">Vous pourrez connecter vos comptes publicitaires ultérieurement depuis les paramètres. Aucune publication automatique n'est effectuée à ce stade.</p>
+          </section>
+
+          <!-- ===================================================
+               ÉTAPE 3 — OFFRE
+               =================================================== -->
+          <section class="wizard-step" data-step-panel="3" aria-labelledby="step3Title">
+            <div class="wizard-step-head">
+              <h2 id="step3Title">Que souhaitez-vous promouvoir&nbsp;?</h2>
+              <p>Renseignez les informations de l'offre que cette campagne va mettre en avant.</p>
+            </div>
+
+            <div class="wizard-split">
+              <div class="wizard-form-col">
+                <div class="field">
+                  <label for="offerName">Nom du produit ou service *</label>
+                  <input type="text" id="offerName" placeholder="Ex. Formation Création de Sites Web" aria-describedby="offerName-error">
+                  <span class="field-error" id="offerName-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="offerDescription">Description *</label>
+                  <textarea id="offerDescription" placeholder="Ex. Formation pratique pour apprendre à créer et mettre en ligne un site professionnel."></textarea>
+                  <span class="field-error" id="offerDescription-error" role="alert"></span>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="offerPrice">Prix *</label>
+                    <input type="number" id="offerPrice" min="0" step="1" placeholder="Ex. 150000" aria-describedby="offerPrice-error">
+                    <span class="field-error" id="offerPrice-error" role="alert"></span>
+                  </div>
+                  <div class="field">
+                    <label for="offerCurrency">Devise *</label>
+                    <div class="select-wrap">
+                      <select id="offerCurrency" aria-describedby="offerCurrency-error">
+                        <option value="FCFA">FCFA</option>
+                        <option value="EUR">EUR</option>
+                        <option value="USD">USD</option>
+                      </select>
+                      <svg class="select-caret" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <div class="field">
+                  <label for="offerUrl">URL de destination *</label>
+                  <input type="url" id="offerUrl" placeholder="Ex. https://exemple.com" aria-describedby="offerUrl-error">
+                  <span class="field-error" id="offerUrl-error" role="alert"></span>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="offerCategory">Catégorie</label>
+                    <input type="text" id="offerCategory" placeholder="Ex. Formation en ligne">
+                  </div>
+                  <div class="field">
+                    <label for="offerCompany">Nom de l'entreprise</label>
+                    <input type="text" id="offerCompany" placeholder="Ex. Votre entreprise">
+                  </div>
+                </div>
+              </div>
+
+              <aside class="wizard-preview-col">
+                <div class="offer-preview-card">
+                  <span class="offer-preview-eyebrow">Votre offre</span>
+                  <strong class="offer-preview-name" id="offerPreviewName">Nom de votre produit ou service</strong>
+                  <p class="offer-preview-desc" id="offerPreviewDesc">La description apparaîtra ici au fur et à mesure de votre saisie.</p>
+                  <span class="offer-preview-price" id="offerPreviewPrice">—</span>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <!-- ===================================================
+               ÉTAPE 4 — AUDIENCE
+               =================================================== -->
+          <section class="wizard-step" data-step-panel="4" aria-labelledby="step4Title">
+            <div class="wizard-step-head">
+              <h2 id="step4Title">Qui souhaitez-vous atteindre&nbsp;?</h2>
+              <p>Définissez le profil des personnes à qui votre publicité sera destinée.</p>
+            </div>
+
+            <div class="audience-section">
+              <h3>Zone géographique</h3>
+              <div class="field-row">
+                <div class="field">
+                  <label for="audienceCountry">Pays *</label>
+                  <div class="select-wrap">
+                    <select id="audienceCountry" aria-describedby="audienceCountry-error">
+                      <option value="" disabled selected>Sélectionnez un pays</option>
+                      <option value="Bénin">Bénin</option>
+                      <option value="Côte d'Ivoire">Côte d'Ivoire</option>
+                      <option value="Sénégal">Sénégal</option>
+                      <option value="France">France</option>
+                      <option value="Autre">Autre</option>
+                    </select>
+                    <svg class="select-caret" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                  </div>
+                  <span class="field-error" id="audienceCountry-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="audienceCity">Ville / région</label>
+                  <input type="text" id="audienceCity" placeholder="Ex. Cotonou">
+                </div>
+              </div>
+            </div>
+
+            <div class="audience-section">
+              <h3>Âge</h3>
+              <div class="field-row">
+                <div class="field">
+                  <label for="audienceAgeMin">Minimum</label>
+                  <input type="number" id="audienceAgeMin" min="13" max="99" placeholder="18">
+                </div>
+                <div class="field">
+                  <label for="audienceAgeMax">Maximum</label>
+                  <input type="number" id="audienceAgeMax" min="13" max="99" placeholder="45">
+                </div>
+              </div>
+              <span class="field-error" data-error-for="age" role="alert"></span>
+            </div>
+
+            <div class="audience-section">
+              <h3>Genre</h3>
+              <div class="pill-group" data-field="gender" role="radiogroup" aria-label="Genre ciblé">
+                <button type="button" class="pill-choice is-selected" data-value="tous" role="radio" aria-checked="true">Tous</button>
+                <button type="button" class="pill-choice" data-value="hommes" role="radio" aria-checked="false">Hommes</button>
+                <button type="button" class="pill-choice" data-value="femmes" role="radio" aria-checked="false">Femmes</button>
+              </div>
+            </div>
+
+            <div class="audience-section">
+              <h3>Centres d'intérêt</h3>
+              <div class="tag-input-wrap">
+                <div class="tag-list" id="interestTags" aria-live="polite"></div>
+                <div class="tag-input-row">
+                  <input type="text" id="interestInput" placeholder="Ex. Marketing digital — appuyez sur Entrée">
+                  <button type="button" class="btn btn-ghost btn-sm" id="addInterestBtn">Ajouter</button>
+                </div>
+                <div class="tag-suggestions">
+                  <span>Suggestions&nbsp;:</span>
+                  <button type="button" class="tag-suggestion" data-value="Entrepreneuriat">Entrepreneuriat</button>
+                  <button type="button" class="tag-suggestion" data-value="Marketing digital">Marketing digital</button>
+                  <button type="button" class="tag-suggestion" data-value="Création de sites web">Création de sites web</button>
+                  <button type="button" class="tag-suggestion" data-value="E-commerce">E-commerce</button>
+                  <button type="button" class="tag-suggestion" data-value="Business">Business</button>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- ===================================================
+               ÉTAPE 5 — CRÉATIF
+               =================================================== -->
+          <section class="wizard-step" data-step-panel="5" aria-labelledby="step5Title">
+            <div class="wizard-step-head">
+              <h2 id="step5Title">Créez votre publicité</h2>
+              <p>Préparez le contenu qui sera présenté à votre audience.</p>
+            </div>
+
+            <div class="wizard-split">
+              <div class="wizard-form-col">
+                <div class="field">
+                  <label for="creativeMainText">Texte principal *</label>
+                  <textarea id="creativeMainText" placeholder="Ex. Apprenez à créer votre site professionnel en 2 semaines, sans expérience technique."></textarea>
+                  <span class="field-error" id="creativeMainText-error" role="alert"></span>
+                </div>
+                <div class="field">
+                  <label for="creativeTitle">Titre</label>
+                  <input type="text" id="creativeTitle" placeholder="Ex. Formation Création de Sites Web">
+                </div>
+                <div class="field">
+                  <label for="creativeDescription">Description</label>
+                  <input type="text" id="creativeDescription" placeholder="Ex. Places limitées — session en cours">
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="creativeCta">Bouton d'action (CTA) *</label>
+                    <div class="select-wrap">
+                      <select id="creativeCta" aria-describedby="creativeCta-error">
+                        <option value="" disabled selected>Choisissez un CTA</option>
+                        <option value="Acheter">Acheter</option>
+                        <option value="En savoir plus">En savoir plus</option>
+                        <option value="S'inscrire">S'inscrire</option>
+                        <option value="Nous contacter">Nous contacter</option>
+                        <option value="Découvrir">Découvrir</option>
+                        <option value="Obtenir l'offre">Obtenir l'offre</option>
+                      </select>
+                      <svg class="select-caret" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                    <span class="field-error" id="creativeCta-error" role="alert"></span>
+                  </div>
+                  <div class="field">
+                    <label for="creativeUrl">URL de destination *</label>
+                    <input type="url" id="creativeUrl" placeholder="Ex. https://exemple.com" aria-describedby="creativeUrl-error">
+                    <span class="field-error" id="creativeUrl-error" role="alert"></span>
+                  </div>
+                </div>
+
+                <div class="field">
+                  <label>Ajouter une image ou une vidéo <span id="mediaRequiredHint" class="media-required-hint" hidden>(recommandé pour cet objectif)</span></label>
+                  <div class="media-drop" id="mediaDrop" tabindex="0" role="button" aria-label="Ajouter une image ou une vidéo, glisser-déposer ou sélectionner un fichier">
+                    <svg width="26" height="26" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 16V4M12 4l-4 4M12 4l4 4" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/><path d="M4 16v2a2 2 0 002 2h12a2 2 0 002-2v-2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg>
+                    <p><strong>Glissez-déposez</strong> votre fichier ici, ou <span class="media-browse-link">sélectionnez un fichier</span></p>
+                    <span class="media-drop-note">Ce fichier est préparé pour votre campagne — aucun envoi n'est encore effectué.</span>
+                    <input type="file" id="mediaFileInput" accept="image/*,video/*" hidden>
+                  </div>
+                  <div class="media-selected" id="mediaSelected" hidden>
+                    <img id="mediaThumb" alt="" hidden>
+                    <span id="mediaFileName"></span>
+                    <button type="button" class="media-remove-btn" id="mediaRemoveBtn" aria-label="Retirer le fichier">
+                      <svg width="10" height="10" viewBox="0 0 24 24" fill="none"><path d="M5 5l14 14M19 5L5 19" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="advice-box" id="advicePanckdigit">
+                  <span class="advice-tag">Conseil PANCKDIGIT</span>
+                  <p id="adviceText">Choisissez d'abord un objectif à l'étape 1 pour recevoir un conseil adapté.</p>
+                </div>
+              </div>
+
+              <aside class="wizard-preview-col">
+                <span class="preview-title">Aperçu PANCKDIGIT</span>
+                <div class="ad-preview-card">
+                  <div class="ad-preview-media" id="adPreviewMedia">
+                    <svg width="28" height="28" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M4 16l4.5-5 3 3.5L16 9l4 7" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/><rect x="3" y="4" width="18" height="16" rx="2" stroke="currentColor" stroke-width="1.6"/></svg>
+                  </div>
+                  <div class="ad-preview-body">
+                    <span class="ad-preview-company" id="adPreviewCompany">Votre entreprise</span>
+                    <p class="ad-preview-text" id="adPreviewText">Votre texte principal apparaîtra ici.</p>
+                    <strong class="ad-preview-headline" id="adPreviewHeadline">Titre de votre publicité</strong>
+                    <button type="button" class="ad-preview-cta" id="adPreviewCta" disabled>CTA</button>
+                  </div>
+                </div>
+                <p class="preview-disclaimer">Aperçu indicatif PANCKDIGIT — le rendu réel peut varier selon la plateforme choisie.</p>
+              </aside>
+            </div>
+          </section>
+
+          <!-- ===================================================
+               ÉTAPE 6 — BUDGET ET CALENDRIER
+               =================================================== -->
+          <section class="wizard-step" data-step-panel="6" aria-labelledby="step6Title">
+            <div class="wizard-step-head">
+              <h2 id="step6Title">Définissez votre budget</h2>
+              <p>Indiquez combien vous souhaitez investir et sur quelle période.</p>
+            </div>
+
+            <div class="wizard-split">
+              <div class="wizard-form-col">
+                <div class="field">
+                  <label>Type de budget</label>
+                  <div class="pill-group" data-field="budgetType" role="radiogroup" aria-label="Type de budget">
+                    <button type="button" class="pill-choice is-selected" data-value="quotidien" role="radio" aria-checked="true">Budget quotidien</button>
+                    <button type="button" class="pill-choice" data-value="total" role="radio" aria-checked="false">Budget total</button>
+                  </div>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="budgetAmount">Montant *</label>
+                    <input type="number" id="budgetAmount" min="0" step="1" placeholder="Ex. 5000" aria-describedby="budgetAmount-error">
+                    <span class="field-error" id="budgetAmount-error" role="alert"></span>
+                  </div>
+                  <div class="field">
+                    <label for="budgetCurrency">Devise</label>
+                    <div class="select-wrap">
+                      <select id="budgetCurrency">
+                        <option value="FCFA">FCFA</option>
+                        <option value="EUR">EUR</option>
+                        <option value="USD">USD</option>
+                      </select>
+                      <svg class="select-caret" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+                    </div>
+                  </div>
+                </div>
+                <div class="field-row">
+                  <div class="field">
+                    <label for="scheduleStart">Date de début *</label>
+                    <input type="date" id="scheduleStart" aria-describedby="schedule-error">
+                  </div>
+                  <div class="field">
+                    <label for="scheduleEnd">Date de fin *</label>
+                    <input type="date" id="scheduleEnd" aria-describedby="schedule-error">
+                  </div>
+                </div>
+                <span class="field-error" id="schedule-error" role="alert"></span>
+              </div>
+
+              <aside class="wizard-preview-col">
+                <div class="budget-summary-card">
+                  <span class="offer-preview-eyebrow">Résumé du budget</span>
+                  <div class="budget-summary-row"><span>Durée de campagne</span><strong id="budgetDuration">—</strong></div>
+                  <div class="budget-summary-row"><span>Budget quotidien</span><strong id="budgetDailyOut">—</strong></div>
+                  <div class="budget-summary-row budget-summary-total"><span>Budget total estimé</span><strong id="budgetTotalOut">—</strong></div>
+                </div>
+              </aside>
+            </div>
+          </section>
+
+          <!-- ===================================================
+               ÉTAPE 7 — VÉRIFICATION
+               =================================================== -->
+          <section class="wizard-step" data-step-panel="7" aria-labelledby="step7Title">
+            <div class="wizard-step-head">
+              <h2 id="step7Title">Vérifiez votre campagne</h2>
+              <p>Relisez les informations avant de préparer votre campagne.</p>
+            </div>
+
+            <div class="review-grid" id="reviewGrid"><!-- généré par JS --></div>
+
+            <div class="checklist-panel">
+              <h3>Votre campagne est-elle prête&nbsp;?</h3>
+              <ul class="checklist-list" id="checklistList"><!-- généré par JS --></ul>
+            </div>
+
+            <!-- État de confirmation finale (masqué par défaut) -->
+            <div class="success-panel" id="successPanel" hidden>
+              <div class="success-icon" aria-hidden="true">
+                <svg width="24" height="24" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              </div>
+              <h3>Votre campagne est prête</h3>
+              <p>Toutes les informations nécessaires ont été configurées. Vous pouvez maintenant retrouver cette campagne dans votre espace Publicités.</p>
+              <div class="success-actions">
+                <a href="publicites.html" class="btn btn-primary btn-sm">Voir ma campagne</a>
+                <a href="dashboard.html" class="btn btn-ghost btn-sm">Retour au tableau de bord</a>
+              </div>
+            </div>
+          </section>
+
+        </form>
+
+        <!-- ============ BARRE DE NAVIGATION DU PARCOURS ============ -->
+        <div class="wizard-footer" id="wizardFooter">
+          <div class="wizard-footer-right">
+            <button type="button" class="btn btn-ghost btn-sm" id="backBtn" disabled>
+              <svg class="wf-icon-back" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="wf-back-text">Retour</span>
+            </button>
+            <button type="button" class="btn btn-primary" id="nextBtn" disabled>
+              <span class="wf-btn-text">Continuer</span>
+              <svg class="wf-icon-next" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <button type="button" class="btn btn-primary" id="submitBtn" hidden>
+              <svg class="wf-icon-submit" width="15" height="15" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M13.5 3.5c2.5 1 4.5 3.7 4.5 7 0 2.3-.9 4.4-2.4 5.9L12 20l-3.6-3.6C6.9 14.9 6 12.8 6 10.5c0-3.3 2-6 4.5-7a4.7 4.7 0 0 1 3 0z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+                <circle cx="12" cy="10" r="1.7" stroke="currentColor" stroke-width="1.5"/>
+              </svg>
+              <span class="wf-btn-text">Préparer ma campagne</span>
+            </button>
+          </div>
+          <button type="button" class="wizard-cancel-link" id="cancelBtn">Annuler la création</button>
+        </div>
+
+      </div>
+    </main>
+  </div>
+</div>
+
+<!-- ============ MODALE DE CONFIRMATION (Annuler) ============ -->
+<div class="confirm-overlay" id="confirmOverlay" hidden>
+  <div class="confirm-modal" role="alertdialog" aria-modal="true" aria-labelledby="confirmTitle" aria-describedby="confirmDesc">
+    <h3 id="confirmTitle">Abandonner la création de cette campagne&nbsp;?</h3>
+    <p id="confirmDesc">Les informations déjà renseignées ne seront pas conservées.</p>
+    <div class="confirm-actions">
+      <button type="button" class="btn btn-ghost btn-sm" id="confirmCancelBtn">Continuer la création</button>
+      <button type="button" class="btn btn-primary btn-sm confirm-danger" id="confirmLeaveBtn">Abandonner</button>
+    </div>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script src="adgenius.js"></script>
+</body>
+</html>

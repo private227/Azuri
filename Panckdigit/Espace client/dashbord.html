@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tableau de bord | PANCKDIGIT</title>
+<meta name="description" content="Vue d'ensemble de votre activité PANCKDIGIT : chiffre d'affaires, dépenses, bénéfice, ventes et actions prioritaires du jour.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+
+<link rel="stylesheet" href="app.css">
+<link rel="stylesheet" href="dashboard.css">
+</head>
+<body class="app-body">
+
+<div class="app-shell">
+
+  <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+  <!-- ============ SIDEBAR ============ -->
+  <aside class="sidebar" id="sidebar" aria-label="Navigation de l'espace client">
+    <div class="sidebar-head">
+      <a href="dashboard.html" class="logo">
+        <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="32" height="32" rx="9" fill="url(#gA)"/>
+          <path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+          <circle cx="16" cy="16.5" r="2.1" fill="white"/>
+          <defs><linearGradient id="gA" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs>
+        </svg>
+        <span class="logo-text">PANCKDIGIT</span>
+      </a>
+      <button type="button" class="sidebar-collapse-btn" id="sidebarCollapseBtn" aria-label="Réduire la barre latérale" aria-expanded="true">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M15 6l-6 6 6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+      </button>
+    </div>
+
+    <nav class="sidebar-nav">
+      <div class="nav-group">
+        <span class="nav-group-label">Pilotage</span>
+        <a href="dashboard.html" class="nav-item is-active" aria-current="page">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/></svg></span>
+          <span class="nav-label">Vue d'ensemble</span>
+        </a>
+        <a href="actions.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+          <span class="nav-label">Actions du jour</span>
+          <span class="nav-badge">4</span>
+        </a>
+      </div>
+
+      <div class="nav-group">
+        <span class="nav-group-label">Activité</span>
+        <a href="finance.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M3 17l5-5 4 4 8-8" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 8h5v5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="nav-label">Finance</span>
+        </a>
+        <a href="ventes.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="8" r="3.4" stroke="currentColor" stroke-width="1.7"/><path d="M5 20c1-4 4-6 7-6s6 2 7 6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="nav-label">Ventes</span>
+        </a>
+        <a href="objectifs.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.7"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg></span>
+          <span class="nav-label">Objectifs</span>
+        </a>
+      </div>
+
+      <div class="nav-group">
+        <span class="nav-group-label">Croissance</span>
+        <a href="adgenius.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M11 4h2l6 6v10H5V10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg></span>
+          <span class="nav-label">Publicités</span>
+        </a>
+        <a href="businessmentor.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.2 5.6L20 11l-5.8 2.4L12 19l-2.2-5.6L4 11l5.8-2.4z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+          <span class="nav-label">IA</span>
+        </a>
+        <a href="recommandations.html" class="nav-item">
+          <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l2-7 4 14 2-7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span>
+          <span class="nav-label">Recommandations</span>
+          <span class="nav-badge">2</span>
+        </a>
+      </div>
+    </nav>
+
+    <div class="sidebar-foot">
+      <a href="notifications.html" class="nav-item">
+        <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2a5 5 0 00-5 5v4l-2 4h14l-2-4V7a5 5 0 00-5-5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg></span>
+        <span class="nav-label">Notifications</span>
+        <span class="nav-badge">2</span>
+      </a>
+      <a href="parametres.html" class="nav-item">
+        <span class="nav-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="3" stroke="currentColor" stroke-width="1.7"/><path d="M19.4 13.5a1.7 1.7 0 000-3l1-1.7-1.7-1.7-1.7 1a1.7 1.7 0 00-3 0l-.3-2h-2.4l-.3 2a1.7 1.7 0 00-3 0l-1.7-1L4.6 8.8l1 1.7a1.7 1.7 0 000 3l-1 1.7 1.7 1.7 1.7-1a1.7 1.7 0 003 0l.3 2h2.4l.3-2a1.7 1.7 0 003 0l1.7 1 1.7-1.7z" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round"/></svg></span>
+        <span class="nav-label">Paramètres</span>
+      </a>
+    </div>
+  </aside>
+
+  <div class="app-main">
+
+    <!-- ============ TOPBAR ============ -->
+    <header class="topbar">
+      <div class="topbar-left">
+        <button type="button" class="sidebar-mobile-toggle" id="sidebarMobileToggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="sidebar">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M4 7h16M4 12h16M4 17h16" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+        </button>
+        <div class="topbar-title">
+          <h1>Vue d'ensemble</h1>
+          <span class="topbar-date" id="topbarDate"></span>
+        </div>
+      </div>
+
+      <div class="topbar-actions">
+        <a href="adgenius.html" class="topbar-new-ad-btn" aria-label="Créer une nouvelle publicité">
+          <span class="topbar-new-ad-ico" aria-hidden="true">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none">
+              <path d="M13.5 3.5c2.5 1 4.5 3.7 4.5 7 0 2.3-.9 4.4-2.4 5.9L12 20l-3.6-3.6C6.9 14.9 6 12.8 6 10.5c0-3.3 2-6 4.5-7a4.7 4.7 0 0 1 3 0z" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/>
+              <circle cx="12" cy="10" r="1.7" stroke="currentColor" stroke-width="1.5"/>
+              <path d="M8.5 15.5L6 17l.5-3M15.5 15.5L18 17l-.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+              <path d="M10.3 18.3c0 1.2.7 2.2 1.7 2.7 1-.5 1.7-1.5 1.7-2.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </span>
+          <span class="topbar-new-ad-text">Nouvelle publicité</span>
+        </a>
+
+        <div class="dropdown">
+          <button type="button" class="icon-btn" id="notifBtn" aria-haspopup="true" aria-expanded="false" aria-label="Notifications">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="M12 2a5 5 0 00-5 5v4l-2 4h14l-2-4V7a5 5 0 00-5-5z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/></svg>
+            <span class="badge-dot" aria-hidden="true"></span>
+          </button>
+          <div class="dropdown-panel" id="notifPanel">
+            <div class="dropdown-head">Notifications</div>
+            <div class="dropdown-list">
+              <div class="dropdown-item"><strong>Coût d'acquisition en hausse</strong>La campagne AdGenius coûte 18&nbsp;% plus cher cette semaine.<br><span class="time">Il y a 2&nbsp;h</span></div>
+              <div class="dropdown-item"><strong>Abonnement sous-utilisé</strong>Un abonnement récurrent semble peu utilisé ce mois-ci.<br><span class="time">Hier</span></div>
+            </div>
+            <div class="dropdown-foot"><a href="notifications.html">Voir toutes les notifications</a></div>
+          </div>
+        </div>
+
+        <div class="dropdown">
+          <button type="button" class="user-menu-btn" id="userMenuBtn" aria-haspopup="true" aria-expanded="false">
+            <span class="user-avatar">SL</span>
+            <span class="user-name">Sarah L.</span>
+            <svg class="user-chevron" width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </button>
+          <div class="dropdown-panel" id="userPanel" style="min-width:200px;">
+            <div class="dropdown-list">
+              <a class="dropdown-item" href="parametres.html">Paramètres du compte</a>
+              <a class="dropdown-item" href="tarifs.html">Gérer mon abonnement</a>
+              <a class="dropdown-item" href="../index.html">Déconnexion</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- ============ CONTENU ============ -->
+    <main class="app-content">
+      <div class="content-inner">
+
+        <!-- ---- Bandeau d'accroche ---- -->
+        <div class="dash-intro">
+          <p>Bonjour Sarah — voici ce qui mérite votre attention aujourd'hui.</p>
+          <div class="period-switch-wrap">
+            <span class="period-switch-label">Comparer sur</span>
+            <div class="period-switch" role="group" aria-label="Fenêtre de comparaison des indicateurs">
+              <button type="button" class="period-btn" data-period="7j">7 jours</button>
+              <button type="button" class="period-btn is-active" data-period="30j">30 jours</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- ---- Bloc actions principales ---- -->
+        <section class="primary-actions-panel" aria-labelledby="primaryActionsTitle">
+          <div class="primary-actions-head">
+            <h2 id="primaryActionsTitle">Que voulez-vous faire aujourd'hui&nbsp;?</h2>
+            <p>Passez directement à l'action ou consultez ce qui mérite votre attention.</p>
+          </div>
+          <div class="primary-actions-grid">
+            <article class="pa-card pa-card-main">
+              <span class="pa-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M13.5 3.5c2.5 1 4.5 3.7 4.5 7 0 2.3-.9 4.4-2.4 5.9L12 20l-3.6-3.6C6.9 14.9 6 12.8 6 10.5c0-3.3 2-6 4.5-7a4.7 4.7 0 0 1 3 0z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round"/>
+                  <circle cx="12" cy="10" r="1.7" stroke="currentColor" stroke-width="1.5"/>
+                  <path d="M8.5 15.5L6 17l.5-3M15.5 15.5L18 17l-.5-3" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M10.3 18.3c0 1.2.7 2.2 1.7 2.7 1-.5 1.7-1.5 1.7-2.7" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div class="pa-body">
+                <h3>Lancer une publicité</h3>
+                <p>Créez et préparez une nouvelle campagne pour promouvoir votre produit ou votre service.</p>
+              </div>
+              <a href="adgenius.html" class="pa-btn pa-btn-main">Commencer</a>
+            </article>
+
+            <article class="pa-card">
+              <span class="pa-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M9.5 14.5l5-5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/>
+                  <path d="M11 7.5l1.6-1.6a3.6 3.6 0 015 5L16 12.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                  <path d="M13 16.5l-1.6 1.6a3.6 3.6 0 01-5-5L8 11.5" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/>
+                </svg>
+              </span>
+              <div class="pa-body">
+                <h3>Connecter mes campagnes</h3>
+                <p>Retrouvez vos campagnes publicitaires et analysez leurs performances.</p>
+              </div>
+              <a href="adgenius.html" class="pa-btn pa-btn-secondary">Connecter</a>
+            </article>
+
+            <article class="pa-card">
+              <span class="pa-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none">
+                  <path d="M4 20V10M10 20V4M16 20v-7M20 20v-3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
+                </svg>
+              </span>
+              <div class="pa-body">
+                <h3>Analyser mon activité</h3>
+                <p>Comprenez vos ventes, vos dépenses, votre bénéfice et vos objectifs.</p>
+              </div>
+              <a href="finance.html" class="pa-btn pa-btn-secondary">Voir mon activité</a>
+            </article>
+          </div>
+        </section>
+
+        <!-- ---- KPI ---- -->
+        <section class="kpi-grid" aria-label="Indicateurs clés">
+          <div class="kpi-card">
+            <span class="kpi-label">Chiffre d'affaires</span>
+            <span class="kpi-value" data-kpi="ca">190 000 FCFA</span>
+            <span class="kpi-delta is-up" data-kpi-delta="ca"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 18L18 6M18 6H9M18 6v9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>+8,2 %</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Dépenses</span>
+            <span class="kpi-value" data-kpi="depenses">101 000 FCFA</span>
+            <span class="kpi-delta is-down is-alert" data-kpi-delta="depenses"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 18H9M18 18V9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>+14,0 %</span>
+          </div>
+          <div class="kpi-card kpi-card-highlight">
+            <span class="kpi-label">Bénéfice</span>
+            <span class="kpi-value" data-kpi="benefice">89 000 FCFA</span>
+            <span class="kpi-delta is-up" data-kpi-delta="benefice"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 18L18 6M18 6H9M18 6v9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>+2,3 %</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Ventes</span>
+            <span class="kpi-value" data-kpi="ventes">27</span>
+            <span class="kpi-delta is-up" data-kpi-delta="ventes"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 18L18 6M18 6H9M18 6v9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>+12,0 %</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Prospects actifs</span>
+            <span class="kpi-value" data-kpi="prospects">18</span>
+            <span class="kpi-delta is-neutral" data-kpi-delta="prospects">3 nouveaux ce mois</span>
+          </div>
+          <div class="kpi-card">
+            <span class="kpi-label">Taux de conversion</span>
+            <span class="kpi-value" data-kpi="conversion">4,3 %</span>
+            <span class="kpi-delta is-down is-alert" data-kpi-delta="conversion"><svg width="12" height="12" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 18H9M18 18V9" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>-0,4 pt</span>
+          </div>
+        </section>
+
+        <div class="dash-grid">
+          <!-- ---- Colonne principale ---- -->
+          <div class="dash-col-main">
+
+            <!-- Votre prochaine action -->
+            <section class="panel next-action-panel" aria-labelledby="nextActionTitle">
+              <span class="next-action-flag">Recommandation</span>
+              <div class="panel-head">
+                <h2 id="nextActionTitle">Votre prochaine action</h2>
+              </div>
+              <div class="next-action-body">
+                <p class="next-action-headline">Analysez votre campagne publicitaire</p>
+                <p class="next-action-explain">Votre campagne reçoit des clics mais les conversions restent faibles. Commencez par vérifier votre page de destination.</p>
+                <a href="adgenius.html" class="next-action-btn">Analyser la campagne</a>
+              </div>
+            </section>
+
+            <!-- Que dois-je faire aujourd'hui -->
+            <section class="panel actions-panel" aria-labelledby="actionsTitle">
+              <div class="panel-head">
+                <h2 id="actionsTitle">Que dois-je faire aujourd'hui&nbsp;?</h2>
+                <a href="actions.html" class="panel-link">Tout voir <span aria-hidden="true">→</span></a>
+              </div>
+              <ul class="today-action-list">
+                <li class="today-action" data-action="prospects">
+                  <button type="button" class="action-num" aria-pressed="false" aria-label="Marquer cette action comme terminée"><span class="num-text">01</span><svg class="num-check" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                  <div class="action-body">
+                    <strong>Relancer 7 prospects</strong>
+                    <p><span class="why">Pourquoi&nbsp;?</span> Ces prospects ont montré un intérêt mais aucune nouvelle interaction n'a été enregistrée.</p>
+                  </div>
+                  <button type="button" class="btn btn-ghost btn-sm action-btn">Voir les prospects</button>
+                </li>
+                <li class="today-action" data-action="campagne">
+                  <button type="button" class="action-num" aria-pressed="false" aria-label="Marquer cette action comme terminée"><span class="num-text">02</span><svg class="num-check" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                  <div class="action-body">
+                    <strong>Analyser la campagne publicitaire</strong>
+                    <p><span class="why">Pourquoi&nbsp;?</span> Le coût d'acquisition a augmenté sur la période observée.</p>
+                  </div>
+                  <button type="button" class="btn btn-ghost btn-sm action-btn">Analyser</button>
+                </li>
+                <li class="today-action" data-action="depense">
+                  <button type="button" class="action-num" aria-pressed="false" aria-label="Marquer cette action comme terminée"><span class="num-text">03</span><svg class="num-check" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                  <div class="action-body">
+                    <strong>Vérifier une dépense récurrente</strong>
+                    <p><span class="why">Pourquoi&nbsp;?</span> Un abonnement semble sous-utilisé et pèse sur votre bénéfice.</p>
+                  </div>
+                  <button type="button" class="btn btn-ghost btn-sm action-btn">Voir mes dépenses</button>
+                </li>
+                <li class="today-action" data-action="objectif">
+                  <button type="button" class="action-num" aria-pressed="false" aria-label="Marquer cette action comme terminée"><span class="num-text">04</span><svg class="num-check" width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+                  <div class="action-body">
+                    <strong>Avancer sur l'objectif du mois</strong>
+                    <p><span class="why">Pourquoi&nbsp;?</span> Votre progression actuelle (17,8&nbsp;%) est inférieure au rythme nécessaire pour atteindre votre objectif — il reste 411 000 FCFA de bénéfice à générer.</p>
+                  </div>
+                  <button type="button" class="btn btn-ghost btn-sm action-btn">Voir l'objectif</button>
+                </li>
+              </ul>
+            </section>
+
+            <!-- Synthèse intelligente -->
+            <section class="panel synthesis-panel" aria-labelledby="synthesisTitle">
+              <div class="panel-head">
+                <h2 id="synthesisTitle">Ce qu'il faut retenir</h2>
+              </div>
+              <div class="synthesis-flow">
+                <div class="synthesis-step">
+                  <span class="synthesis-tag tag-constat">Constat</span>
+                  <p>Votre chiffre d'affaires progresse de 8,2&nbsp;%, mais vos dépenses augmentent plus rapidement, à 14,0&nbsp;%.</p>
+                </div>
+                <div class="synthesis-step">
+                  <span class="synthesis-tag tag-explication">Explication</span>
+                  <p>Résultat&nbsp;: votre bénéfice ne progresse que de 2,3&nbsp;% sur la même période, bien en dessous de la croissance de votre activité.</p>
+                </div>
+                <div class="synthesis-step">
+                  <span class="synthesis-tag tag-action">Action recommandée</span>
+                  <p>Identifiez les postes de dépenses qui réduisent votre bénéfice, en priorité les abonnements récurrents sous-utilisés.</p>
+                </div>
+              </div>
+            </section>
+          </div>
+
+          <!-- ---- Colonne latérale ---- -->
+          <div class="dash-col-side">
+
+            <!-- Objectif -->
+            <section class="panel objective-panel" aria-labelledby="objectiveTitle">
+              <h2 id="objectiveTitle">Objectif mensuel</h2>
+              <div class="objective-body">
+                <div class="objective-ring">
+                  <svg viewBox="0 0 120 120">
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#E4E9F3" stroke-width="12"/>
+                    <circle cx="60" cy="60" r="50" fill="none" stroke="#2F5CFF" stroke-width="12" stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="258" transform="rotate(-90 60 60)"/>
+                  </svg>
+                  <div class="ring-value"><strong>17,8&nbsp;%</strong><span>atteint</span></div>
+                </div>
+                <div class="objective-meta">
+                  <div class="row"><span>Bénéfice actuel</span><strong>89 000 FCFA</strong></div>
+                  <div class="row"><span>Objectif</span><strong>500 000 FCFA</strong></div>
+                  <div class="row"><span>Reste à générer</span><strong>411 000 FCFA</strong></div>
+                </div>
+              </div>
+            </section>
+
+            <!-- Informations importantes -->
+            <section class="panel alerts-panel" aria-labelledby="alertsTitle">
+              <h2 id="alertsTitle">Informations importantes</h2>
+              <ul class="alert-list">
+                <li class="alert-row is-warn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5M12 16.5h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/></svg>
+                  <span>Le coût d'acquisition AdGenius a augmenté de 18&nbsp;% cette semaine.</span>
+                </li>
+                <li class="alert-row is-warn">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 8v5M12 16.5h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/></svg>
+                  <span>Un abonnement récurrent semble sous-utilisé ce mois-ci.</span>
+                </li>
+                <li class="alert-row is-info">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 11v5M12 7.5h.01" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/></svg>
+                  <span>3 nouveaux prospects ajoutés depuis le formulaire de contact.</span>
+                </li>
+              </ul>
+            </section>
+
+            <!-- Activité récente -->
+            <section class="panel activity-panel" aria-labelledby="activityTitle">
+              <h2 id="activityTitle">Activité récente</h2>
+              <ul class="activity-list">
+                <li><span class="activity-dot"></span><div><strong>Vente conclue</strong><span class="activity-time">Il y a 1&nbsp;h</span></div></li>
+                <li><span class="activity-dot"></span><div><strong>Nouveau prospect ajouté</strong><span class="activity-time">Il y a 3&nbsp;h</span></div></li>
+                <li><span class="activity-dot"></span><div><strong>Facture générée</strong><span class="activity-time">Hier</span></div></li>
+              </ul>
+            </section>
+          </div>
+        </div>
+
+      </div>
+    </main>
+  </div>
+</div>
+
+<script src="app.js"></script>
+<script src="dashboard.js"></script>
+</body>
+</html>

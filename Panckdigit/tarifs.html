@@ -1,0 +1,441 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tarifs — PANCKDIGIT</title>
+<meta name="description" content="Découvrez les tarifs PANCKDIGIT et choisissez la formule adaptée à votre activité : Gratuit, Pro ou Business.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="tarifs.css">
+</head>
+<body>
+
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="url(#g1)"/>
+        <path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="16" cy="16.5" r="2.1" fill="white"/>
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs>
+      </svg>
+      PANCKDIGIT
+    </a>
+    <nav class="nav-desktop" aria-label="Navigation principale">
+      <div class="nav-links">
+        <a href="index.html" >Accueil</a>
+        <a href="fonctionnalites.html">Fonctionnalités</a>
+        <a href="tarifs.html" aria-current="page">Tarifs</a>
+        <a href="faq.html">FAQ</a>
+      </div>
+      <div class="header-cta">
+        <a href="connexion.html" class="btn btn-ghost btn-sm">Connexion</a>
+        <a href="inscription.html" class="btn btn-primary btn-sm">Commencer gratuitement</a>
+      </div>
+    </nav>
+    <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav"><span></span></button>
+  </div>
+
+</header>
+
+<nav class="mobile-nav" id="mobile-nav" aria-label="Navigation mobile">
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+    <li><a href="tarifs.html">Tarifs</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    
+  </ul>
+  <div class="mobile-cta">
+    <a href="inscription.html" class="btn btn-primary btn-block">Commencer gratuitement</a>
+    <a href="connexion.html" class="btn btn-ghost btn-block">Connexion</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============ HERO ============ -->
+<section class="page-hero">
+  <div class="container">
+    <span class="kicker">Tarifs</span>
+    <h1>Des outils adaptés à chaque étape de votre activité.</h1>
+    <p>Commencez simplement, puis choisissez la formule qui correspond à vos besoins à mesure que votre activité évolue.</p>
+  </div>
+</section>
+
+<!-- ============ PRICING ============ -->
+<section class="section-tight" id="offres">
+  <div class="container">
+
+    <div class="pricing-toggle">
+      <span class="active">Mensuel</span>
+      <button type="button" class="switch" role="switch" aria-checked="false" aria-label="Basculer entre facturation mensuelle et annuelle"></button>
+      <span>Annuel <span class="save-badge">-20%</span></span>
+    </div>
+
+    <div class="pricing-grid">
+
+      <div class="price-card" data-plan="gratuit">
+        <div class="price-plan-name">Gratuit</div>
+        <p class="price-desc">Pour découvrir PANCKDIGIT et commencer à structurer votre activité.</p>
+        <div class="price-amount"><span class="currency">FCFA</span>0<span>/mois</span></div>
+        <div class="price-annual-note"></div>
+        <ul class="price-feat">
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Dashboard de base</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Suivi des revenus, dépenses et bénéfice</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Suivi limité des ventes</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Objectifs de base</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Accès limité à BusinessMentor AI</li>
+        </ul>
+        <a href="inscription.html" class="btn btn-ghost btn-block">Commencer gratuitement</a>
+      </div>
+
+      <div class="price-card featured" data-plan="pro">
+        <span class="price-badge">Le plus populaire</span>
+        <div class="price-plan-name">Pro</div>
+        <p class="price-desc">Pour les entrepreneurs qui utilisent régulièrement PANCKDIGIT.</p>
+        <div class="price-amount"><span class="currency">FCFA</span>15 000<span>/mois</span></div>
+        <div class="price-annual-note"></div>
+        <ul class="price-feat">
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tout Gratuit, en illimité</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>SalesCoach et CRM prospects complets</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>AdGenius et suivi marketing</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Goal2Business et Action Planner</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Crédits IA mensuels inclus</li>
+        </ul>
+        <a href="inscription.html" class="btn btn-light btn-block">Commencer avec Pro</a>
+      </div>
+
+      <div class="price-card" data-plan="business">
+        <div class="price-plan-name">Business</div>
+        <p class="price-desc">Pour les activités qui ont besoin d'un pilotage plus avancé.</p>
+        <div class="price-amount"><span class="currency">FCFA</span>35 000<span>/mois</span></div>
+        <div class="price-annual-note"></div>
+        <ul class="price-feat">
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Tout Pro inclus</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Analyses financières et commerciales avancées</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Volume de crédits IA plus élevé</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Jusqu'à 5 membres d'équipe</li>
+          <li><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Support prioritaire</li>
+        </ul>
+        <a href="inscription.html" class="btn btn-ghost btn-block">Commencer avec Business</a>
+      </div>
+
+    </div>
+    <p class="demo-note">Prix indicatifs, facilement ajustables — facturation en FCFA, aucun frais caché.</p>
+  </div>
+</section>
+
+<!-- ============ COMPARISON TABLE ============ -->
+<section class="section section-alt section-border-top">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Comparatif détaillé</span>
+      <h2>Toutes les fonctionnalités, formule par formule.</h2>
+    </div>
+    <div style="overflow-x:auto;">
+      <table class="compare-table">
+        <thead>
+          <tr><th>Fonctionnalité</th><th>Gratuit</th><th>Pro</th><th>Business</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Dashboard</td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td>Finance / ProfitMax</td>
+            <td class="yes"><span class="limited">Basique</span></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            <td class="yes"><span class="adv">Avancé</span></td>
+          </tr>
+          <tr>
+            <td>CRM / SalesCoach</td>
+            <td class="dash">—</td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td>AdGenius</td>
+            <td class="dash">—</td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td>Goal2Business</td>
+            <td class="yes"><span class="limited">Objectif simple</span></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td>BusinessMentor AI</td>
+            <td class="yes"><span class="limited">Limité</span></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            <td class="yes"><span class="adv">Avancé</span></td>
+          </tr>
+          <tr>
+            <td>Action Planner</td>
+            <td class="yes"><span class="limited">Limité</span></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td>Notifications</td>
+            <td class="yes"><span class="limited">Essentielles</span></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td>Gamification (progression)</td>
+            <td class="dash">—</td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+            <td class="yes"><svg class="tick" width="16" height="16" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg></td>
+          </tr>
+          <tr>
+            <td>Crédits IA</td>
+            <td>Volume découverte</td>
+            <td>Volume mensuel inclus</td>
+            <td>Volume mensuel étendu</td>
+          </tr>
+          <tr>
+            <td>Membres d'équipe</td>
+            <td>1</td>
+            <td>1</td>
+            <td>5</td>
+          </tr>
+          <tr>
+            <td>Support</td>
+            <td>Standard</td>
+            <td>Standard</td>
+            <td>Prioritaire</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="compare-scroll-hint">Faites glisser le tableau horizontalement pour voir toutes les colonnes →</p>
+  </div>
+</section>
+
+<!-- ============ QUEL PLAN CHOISIR ============ -->
+<section class="section section-border-top">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Aide au choix</span>
+      <h2>Vous ne savez pas quelle formule choisir&nbsp;?</h2>
+    </div>
+    <div class="finder-grid">
+      <div class="finder-card">
+        <span class="finder-tag">Gratuit</span>
+        <h3>Vous débutez</h3>
+        <p>Vous découvrez PANCKDIGIT et souhaitez commencer à structurer votre activité sans engagement.</p>
+      </div>
+      <div class="finder-card">
+        <span class="finder-tag">Pro</span>
+        <h3>Vous pilotez régulièrement</h3>
+        <p>Vous suivez déjà vos ventes et vos finances et voulez aller plus loin avec l'IA et le CRM.</p>
+      </div>
+      <div class="finder-card">
+        <span class="finder-tag">Business</span>
+        <h3>Votre activité est structurée</h3>
+        <p>Vous avez une équipe ou des besoins avancés en analyse et en accompagnement.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VALEUR ============ -->
+<section class="section section-alt section-border-top">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Ce que vous payez réellement</span>
+      <h2>PANCKDIGIT n'est pas seulement un tableau de bord.</h2>
+    </div>
+    <div class="value-chain">
+      <div class="value-node"><span class="vico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l2-7 4 14 2-7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg></span><strong>Données</strong></div>
+      <span class="value-plus">+</span>
+      <div class="value-node"><span class="vico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="3" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="3" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/><rect x="13" y="13" width="8" height="8" rx="2" stroke="currentColor" stroke-width="1.7"/></svg></span><strong>Analyse</strong></div>
+      <span class="value-plus">+</span>
+      <div class="value-node"><span class="vico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M12 3l2.2 5.6L20 11l-5.8 2.4L12 19l-2.2-5.6L4 11l5.8-2.4z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg></span><strong>IA</strong></div>
+      <span class="value-plus">+</span>
+      <div class="value-node"><span class="vico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="8" stroke="currentColor" stroke-width="1.8"/><path d="M12 8v4l3 2" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><strong>Objectifs</strong></div>
+      <span class="value-plus">+</span>
+      <div class="value-node"><span class="vico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M9 11l3 3L22 4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/><path d="M21 12v7a2 2 0 01-2 2H5a2 2 0 01-2-2V7a2 2 0 012-2h11" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span><strong>Actions</strong></div>
+      <span class="value-plus">+</span>
+      <div class="value-node"><span class="vico"><svg width="20" height="20" viewBox="0 0 24 24" fill="none"><path d="M4 12h4l2-7 4 14 2-7h4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" opacity=".4"/><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/></svg></span><strong>Suivi</strong></div>
+    </div>
+    <p class="value-result">Vous ne payez pas pour un simple logiciel : vous payez pour un environnement centralisé qui vous aide réellement à mieux piloter votre activité, jour après jour.</p>
+  </div>
+</section>
+
+<!-- ============ CRÉDITS IA ============ -->
+<section class="section section-border-top">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Fonctionnement de l'IA</span>
+      <h2>Certaines fonctionnalités IA utilisent des crédits.</h2>
+      <p>BusinessMentor AI s'appuie sur un système de crédits pour rester transparent et prévisible dans son utilisation.</p>
+    </div>
+    <div class="credits-wrap">
+      <div class="credits-panel">
+        <h3>Votre solde de crédits</h3>
+        <div class="credits-meter">
+          <div class="credits-bar"><span></span></div>
+          <strong>640 / 1 000</strong>
+        </div>
+        <p style="font-size:13px; color:var(--ink-faint);">Solde visible à tout moment depuis votre espace PANCKDIGIT.</p>
+      </div>
+      <div class="credits-panel">
+        <h3>Comment ça fonctionne</h3>
+        <ul class="credits-steps">
+          <li><span class="cnum">1</span>Chaque formule inclut un volume de crédits IA renouvelé chaque mois.</li>
+          <li><span class="cnum">2</span>Une recommandation ou une analyse générée par l'IA consomme des crédits.</li>
+          <li><span class="cnum">3</span>Votre solde est visible en temps réel dans votre espace.</li>
+          <li><span class="cnum">4</span>Des crédits supplémentaires pourront être ajoutés si votre usage le nécessite.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ PAIEMENTS ============ -->
+<section class="section section-alt section-border-top">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Paiement</span>
+      <h2>Des moyens de paiement pensés pour votre marché.</h2>
+      <p>PANCKDIGIT est conçu pour évoluer vers plusieurs moyens de paiement, en commençant par ceux les plus utilisés localement.</p>
+    </div>
+    <div class="pay-methods" style="justify-content:center;">
+      <span class="pay-chip"><span class="picon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><rect x="2" y="5" width="20" height="14" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M2 10h20" stroke="currentColor" stroke-width="1.8"/></svg></span>Carte bancaire</span>
+      <span class="pay-chip soon"><span class="picon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><rect x="5" y="2" width="14" height="20" rx="2" stroke="currentColor" stroke-width="1.8"/><path d="M9 18h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>Mobile Money<span class="soon-tag">Bientôt</span></span>
+      <span class="pay-chip soon"><span class="picon"><svg width="13" height="13" viewBox="0 0 24 24" fill="none"><circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/><path d="M8 12h8M12 8v8" stroke="currentColor" stroke-width="1.8"/></svg></span>Paiements internationaux<span class="soon-tag">Bientôt</span></span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ FAQ TARIFS ============ -->
+<section class="section section-border-top">
+  <div class="container">
+    <div class="section-head center">
+      <span class="kicker">Questions fréquentes</span>
+      <h2>Tout savoir sur la facturation.</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Puis-je commencer gratuitement&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, la formule Gratuite est disponible sans limite de durée et sans carte bancaire.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Puis-je changer de formule&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, vous pouvez passer d'une formule à l'autre à tout moment depuis votre espace de facturation.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Puis-je annuler mon abonnement&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, sans engagement. L'annulation prend effet à la fin de la période déjà facturée.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Les paiements sont-ils mensuels ou annuels&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Les deux sont proposés. La facturation annuelle offre une réduction de 20% par rapport au tarif mensuel.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Que se passe-t-il si je change de formule&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Le changement est immédiat et votre facturation est ajustée au prorata de la période en cours.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Les fonctionnalités IA sont-elles incluses&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Chaque formule inclut un volume de crédits IA renouvelé chaque mois, décrit dans la section « Fonctionnement de l'IA » ci-dessus.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Comment fonctionnent les crédits IA&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Chaque analyse ou recommandation générée par BusinessMentor AI consomme des crédits, dont le solde est visible en temps réel dans votre espace.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Puis-je utiliser PANCKDIGIT depuis un téléphone&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, PANCKDIGIT est entièrement responsive et fonctionne sur mobile, tablette et ordinateur.</div></div>
+      </div>
+      <div class="faq-item" data-open="false">
+        <button type="button" class="faq-question" aria-expanded="false">Mes données sont-elles conservées si je change de formule&nbsp;?<span class="plus"></span></button>
+        <div class="faq-answer"><div class="faq-answer-inner">Oui, toutes vos données restent intactes lors d'un changement de formule, dans un sens comme dans l'autre.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="section">
+  <div class="container">
+    <div class="cta-final">
+      <h2>Prêt à mieux piloter votre activité&nbsp;?</h2>
+      <p>Commencez avec les outils essentiels et faites évoluer votre expérience PANCKDIGIT à mesure que votre activité grandit.</p>
+      <div class="hero-actions">
+        <a href="inscription.html" class="btn btn-light">Commencer gratuitement</a>
+        <a href="fonctionnalites.html" class="btn btn-ghost">Voir les fonctionnalités</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="32" height="32" rx="9" fill="url(#g3)"/><path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16.5" r="2.1" fill="white"/><defs><linearGradient id="g3" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs></svg>
+          PANCKDIGIT
+        </a>
+        <p>Le copilote digital des entrepreneurs, freelances et petites entreprises qui veulent piloter leur activité avec clarté.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produit</h4>
+        <ul>
+          <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+          <li><a href="tarifs.html">Tarifs</a></li>
+          
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="faq.html">Centre d'aide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="Confidentialite.html">Confidentialité</a></li>
+          <li><a href="condition.html">Conditions d'utilisation</a></li>
+          <li><a href="mention.html">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PANCKDIGIT. Tous droits réservés.</span>
+      <div class="footer-social">
+        <a href="https://linkedin.com" aria-label="LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9z"/></svg></a>
+        <a href="https://x.com" aria-label="X"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h6.9l4.8 6.3zm-1.2 18h1.9L7.4 4H5.4z"/></svg></a>
+        <a href="https://instagram.com" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="tarifs.js"></script>
+</body>
+</html>

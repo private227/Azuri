@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact PANCKDIGIT — Parlons de votre projet</title>
+<meta name="description" content="Une question, une idée ou besoin d'aide ? Contactez l'équipe PANCKDIGIT et expliquez-nous simplement ce dont vous avez besoin.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="contact.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="url(#g1)"/>
+        <path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="16" cy="16.5" r="2.1" fill="white"/>
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs>
+      </svg>
+      PANCKDIGIT
+    </a>
+    <nav class="nav-desktop" aria-label="Navigation principale">
+      <div class="nav-links">
+        <a href="index.html">Accueil</a>
+        <a href="fonctionnalites.html">Fonctionnalités</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="faq.html">FAQ</a>
+        <a href="a-propos.html">À propos</a>
+        <a href="contact.html" aria-current="page">Contact</a>
+      </div>
+      <div class="header-cta">
+        <a href="connexion.html" class="btn btn-ghost btn-sm">Connexion</a>
+        <a href="inscription.html" class="btn btn-primary btn-sm">Commencer gratuitement</a>
+      </div>
+    </nav>
+    <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav"><span></span></button>
+  </div>
+</header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Navigation mobile">
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+    <li><a href="tarifs.html">Tarifs</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    <li><a href="a-propos.html">À propos</a></li>
+    <li><a href="contact.html" aria-current="page">Contact</a></li>
+  </ul>
+  <div class="mobile-cta">
+    <a href="inscription.html" class="btn btn-primary btn-block">Commencer gratuitement</a>
+    <a href="connexion.html" class="btn btn-ghost btn-block">Connexion</a>
+  </div>
+</nav>
+
+<main>
+
+  <!-- ============ HERO COMPACT ============ -->
+  <section class="contact-hero">
+    <div class="container">
+      <span class="kicker">Contact PANCKDIGIT</span>
+      <h1>Parlons de votre projet.</h1>
+      <p>Une question, une idée ou besoin d'aide&nbsp;? Envoyez-nous un message et expliquez-nous simplement ce dont vous avez besoin.</p>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT WORKSPACE ============ -->
+  <section class="contact-workspace">
+    <div class="container workspace-grid">
+
+      <!-- COLONNE INFORMATIONS -->
+      <aside class="contact-info" aria-label="Informations de contact">
+        <h2>Comment pouvons-nous vous aider&nbsp;?</h2>
+        <p class="contact-info-lede">Choisissez le motif le plus proche de votre demande, cela nous aide à vous répondre plus rapidement.</p>
+
+        <ul class="reason-list" id="reasonList">
+          <li>
+            <button type="button" class="reason-row" data-reason="Question générale">
+              <span class="reason-dot" aria-hidden="true"></span>
+              <span class="reason-num">01</span>
+              <span class="reason-label">Question générale</span>
+              <svg class="reason-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="reason-row" data-reason="Assistance">
+              <span class="reason-dot" aria-hidden="true"></span>
+              <span class="reason-num">02</span>
+              <span class="reason-label">Assistance</span>
+              <svg class="reason-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="reason-row" data-reason="Abonnement">
+              <span class="reason-dot" aria-hidden="true"></span>
+              <span class="reason-num">03</span>
+              <span class="reason-label">Abonnement</span>
+              <svg class="reason-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="reason-row" data-reason="Suggestion">
+              <span class="reason-dot" aria-hidden="true"></span>
+              <span class="reason-num">04</span>
+              <span class="reason-label">Suggestion</span>
+              <svg class="reason-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </li>
+          <li>
+            <button type="button" class="reason-row" data-reason="Partenariat">
+              <span class="reason-dot" aria-hidden="true"></span>
+              <span class="reason-num">05</span>
+              <span class="reason-label">Partenariat</span>
+              <svg class="reason-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+          </li>
+        </ul>
+
+        <div class="contact-help-box">
+          <p class="help-eyebrow">Vous préférez consulter les réponses&nbsp;?</p>
+          <p class="help-text">Retrouvez les réponses aux questions les plus fréquentes dans notre centre d'aide.</p>
+          <a href="faq.html" class="help-link">Consulter la FAQ <span aria-hidden="true">→</span></a>
+        </div>
+
+        <a href="index.html" class="back-home-link">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M19 12H5M11 18l-6-6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Retourner à l'accueil
+        </a>
+      </aside>
+
+      <!-- COLONNE FORMULAIRE -->
+      <div class="contact-form-panel">
+        <div class="form-head">
+          <h2>Envoyez-nous un message</h2>
+          <p>Quelques informations suffisent pour nous permettre de mieux comprendre votre demande.</p>
+        </div>
+
+        <form id="contactForm" class="contact-form" novalidate>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="firstName">Prénom</label>
+              <input type="text" id="firstName" name="firstName" autocomplete="given-name" aria-describedby="firstName-error">
+              <span class="field-error" id="firstName-error" role="alert"></span>
+            </div>
+            <div class="field">
+              <label for="lastName">Nom</label>
+              <input type="text" id="lastName" name="lastName" autocomplete="family-name" aria-describedby="lastName-error">
+              <span class="field-error" id="lastName-error" role="alert"></span>
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="email">Adresse e-mail</label>
+            <input type="email" id="email" name="email" autocomplete="email" aria-describedby="email-error">
+            <span class="field-error" id="email-error" role="alert"></span>
+          </div>
+
+          <div class="field">
+            <label for="subject">Sujet</label>
+            <input type="text" id="subject" name="subject" placeholder="Objet de votre message" aria-describedby="subject-error">
+            <span class="field-error" id="subject-error" role="alert"></span>
+          </div>
+
+          <div class="field">
+            <label for="requestType">Type de demande</label>
+            <div class="select-wrap">
+              <select id="requestType" name="requestType" aria-describedby="requestType-error">
+                <option value="" disabled selected>Sélectionnez un type de demande</option>
+                <option value="Question générale">Question générale</option>
+                <option value="Assistance">Assistance</option>
+                <option value="Abonnement">Abonnement</option>
+                <option value="Fonctionnalité">Fonctionnalité</option>
+                <option value="Suggestion">Suggestion</option>
+                <option value="Partenariat">Partenariat</option>
+                <option value="Autre">Autre</option>
+              </select>
+              <svg class="select-caret" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M6 9l6 6 6-6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <span class="field-error" id="requestType-error" role="alert"></span>
+          </div>
+
+          <div class="field">
+            <div class="field-label-row">
+              <label for="message">Votre message</label>
+              <span class="char-counter" id="charCounter">0 / 1000</span>
+            </div>
+            <textarea id="message" name="message" placeholder="Expliquez-nous votre demande..." maxlength="1000" aria-describedby="message-error"></textarea>
+            <span class="field-error" id="message-error" role="alert"></span>
+          </div>
+
+          <div class="form-submit-row">
+            <button type="submit" class="btn btn-primary btn-submit" id="submitBtn">
+              <span class="btn-label">Envoyer le message</span>
+              <svg class="btn-arrow" width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>
+              <span class="btn-spinner" aria-hidden="true"></span>
+            </button>
+          </div>
+
+          <p class="form-microcopy">En envoyant ce formulaire, vous acceptez que les informations fournies soient utilisées pour répondre à votre demande. <a href="confidentialite.html">Confidentialité</a></p>
+
+         
+        </form>
+
+        <div class="form-success" id="formSuccess" hidden>
+          <div class="success-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M5 13l4 4L19 7" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Merci pour votre message.</h3>
+          <p>Votre demande a bien été prise en compte.</p>
+          <button type="button" class="btn btn-ghost btn-sm" id="newMessageBtn">Envoyer un autre message</button>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============ MINI FAQ ============ -->
+  <section class="mini-faq">
+    <div class="container mini-faq-inner">
+      <h2>Avant de nous écrire</h2>
+      <ul class="mini-faq-list">
+        <li><a href="inscription.html"><span>Comment commencer avec PANCKDIGIT&nbsp;?</span><span class="mini-faq-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="tarifs.html"><span>Quelle offre choisir&nbsp;?</span><span class="mini-faq-arrow" aria-hidden="true">→</span></a></li>
+        <li><a href="fonctionnalites.html"><span>Comment fonctionne PANCKDIGIT&nbsp;?</span><span class="mini-faq-arrow" aria-hidden="true">→</span></a></li>
+      </ul>
+    </div>
+  </section>
+
+  <!-- ============ LIEN DISCRET AVANT FOOTER ============ -->
+  <div class="container">
+    <div class="pre-footer-note">
+      <span>Pas encore de compte PANCKDIGIT&nbsp;?</span>
+      <a href="inscription.html">Commencer gratuitement <span aria-hidden="true">→</span></a>
+    </div>
+  </div>
+
+</main>
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="32" height="32" rx="9" fill="url(#g3)"/><path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16.5" r="2.1" fill="white"/><defs><linearGradient id="g3" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs></svg>
+          PANCKDIGIT
+        </a>
+        <p>Le copilote digital des entrepreneurs, freelances et petites entreprises qui veulent piloter leur activité avec clarté.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produit</h4>
+        <ul>
+          <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+          <li><a href="tarifs.html">Tarifs</a></li>
+        
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="faq.html">Centre d'aide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="Confidentialite.html">Confidentialité</a></li>
+          <li><a href="condition.html">Conditions d'utilisation</a></li>
+          <li><a href="mention.html">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PANCKDIGIT. Tous droits réservés.</span>
+      <div class="footer-social">
+        <a href="https://linkedin.com" aria-label="LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9z"/></svg></a>
+        <a href="https://x.com" aria-label="X"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h6.9l4.8 6.3zm-1.2 18h1.9L7.4 4H5.4z"/></svg></a>
+        <a href="https://instagram.com" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="contact.js"></script>
+</body>
+</html>

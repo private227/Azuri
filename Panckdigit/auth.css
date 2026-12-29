@@ -1,0 +1,442 @@
+/* =========================================================
+   PANCKDIGIT — auth.css
+   Design System partagé des pages d'authentification.
+   Tokens identiques à css/style.css (landing page) afin que
+   connexion / inscription / mot de passe oublié appartiennent
+   visuellement au même produit.
+   ========================================================= */
+:root {
+  /* Couleurs — reprises à l'identique du Design System PANCKDIGIT */
+  --blue-700: #1B44C8;
+  --blue-600: #2955F5;
+  --blue-500: #4770FF;
+  --blue-50:  #EEF2FF;
+  --blue-100: #E1E9FF;
+
+  --ink-900: #0E1220;
+  --ink-700: #333A4E;
+  --ink-500: #626A7F;
+  --ink-300: #98A0B3;
+
+  --surface-0: #FFFFFF;
+  --surface-50: #F6F8FC;
+  --surface-100: #EFF2F8;
+  --border: #E3E8F2;
+
+  --green-600: #17924F;
+  --green-50: #E9F8EF;
+  --red-600: #D42E2E;
+  --red-50: #FDEDED;
+
+  /* Typographie — mêmes familles que la landing page */
+  --font-display: "Sora", "Segoe UI", sans-serif;
+  --font-body: "Inter", "Segoe UI", sans-serif;
+
+  /* Rayons / ombres — mêmes valeurs que la landing page */
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+  --shadow-sm: 0 1px 2px rgba(14, 18, 32, 0.04), 0 1px 1px rgba(14,18,32,0.03);
+  --shadow-md: 0 12px 32px -12px rgba(20, 30, 70, 0.18);
+  --shadow-lg: 0 24px 60px -20px rgba(20, 30, 70, 0.28);
+
+  --auth-card-width: 440px;
+}
+
+/* =========================================================
+   Reset (identique à la landing page)
+   ========================================================= */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: var(--ink-900);
+  background: var(--surface-50);
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+img, svg { display: block; max-width: 100%; }
+a { color: inherit; text-decoration: none; }
+button { font-family: inherit; cursor: pointer; }
+h1, p { margin: 0; }
+
+:focus-visible {
+  outline: 2.5px solid var(--blue-600);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+  }
+}
+
+/* =========================================================
+   Page shell
+   ========================================================= */
+.auth-page {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Éléments géométriques décoratifs — même langage que le hero de la landing page */
+.auth-deco {
+  position: absolute;
+  z-index: 0;
+  opacity: 0.9;
+  pointer-events: none;
+}
+.auth-deco.tri-1 { top: 64px; left: 6%; }
+.auth-deco.circle-1 { top: 140px; right: 10%; }
+.auth-deco.tri-2 { bottom: 70px; right: 7%; }
+.auth-deco.circle-2 { bottom: 40px; left: 9%; }
+@media (max-width: 640px) { .auth-deco { display: none; } }
+
+/* =========================================================
+   Barre supérieure minimale (pas le header complet du site)
+   ========================================================= */
+.auth-topbar {
+  position: relative;
+  z-index: 1;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 28px 32px;
+}
+.auth-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.05rem;
+  color: var(--ink-900);
+}
+.auth-brand svg { width: 28px; height: 28px; }
+.auth-back-link {
+  font-size: 0.88rem;
+  font-weight: 500;
+  color: var(--ink-500);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.15s ease;
+}
+.auth-back-link svg { width: 14px; height: 14px; }
+.auth-back-link:hover { color: var(--blue-600); }
+
+/* =========================================================
+   Zone centrale
+   ========================================================= */
+.auth-main {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px 20px 56px;
+}
+
+.auth-card {
+  width: 100%;
+  max-width: var(--auth-card-width);
+  background: var(--surface-0);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  padding: 40px 36px;
+}
+
+.auth-eyebrow {
+  display: inline-block;
+  font-size: 13px;
+  font-weight: 600;
+  color: var(--blue-600);
+  letter-spacing: 0.02em;
+  margin-bottom: 14px;
+}
+
+.auth-card h1 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: 1.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  color: var(--ink-900);
+  margin-bottom: 8px;
+}
+
+.auth-card > p.auth-intro {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--ink-500);
+  margin-bottom: 28px;
+}
+
+/* =========================================================
+   Formulaire
+   ========================================================= */
+.auth-form { display: flex; flex-direction: column; gap: 18px; }
+
+.form-field { display: flex; flex-direction: column; gap: 7px; }
+
+.form-field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--ink-700);
+}
+
+.field-optional {
+  font-weight: 400;
+  color: var(--ink-300);
+}
+
+.input-wrap { position: relative; display: flex; align-items: center; }
+
+.form-field input[type="text"],
+.form-field input[type="email"],
+.form-field input[type="password"] {
+  width: 100%;
+  font-family: var(--font-body);
+  font-size: 0.96rem;
+  color: var(--ink-900);
+  background: var(--surface-0);
+  border: 1.5px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease;
+}
+
+.form-field input::placeholder { color: var(--ink-300); }
+
+.form-field input:hover { border-color: var(--ink-300); }
+
+.form-field input:focus {
+  outline: none;
+  border-color: var(--blue-600);
+  box-shadow: 0 0 0 4px var(--blue-50);
+}
+
+.form-field input:disabled {
+  background: var(--surface-100);
+  color: var(--ink-300);
+  cursor: not-allowed;
+}
+
+.form-field.has-password input { padding-right: 44px; }
+
+.password-toggle {
+  position: absolute;
+  right: 6px;
+  width: 34px;
+  height: 34px;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--ink-500);
+  transition: color 0.15s ease, background-color 0.15s ease;
+}
+.password-toggle:hover { color: var(--ink-900); background: var(--surface-100); }
+.password-toggle svg { width: 18px; height: 18px; }
+.password-toggle .eye-off { display: none; }
+.password-toggle[aria-pressed="true"] .eye-on { display: none; }
+.password-toggle[aria-pressed="true"] .eye-off { display: block; }
+
+/* État d'erreur */
+.form-field.has-error input {
+  border-color: var(--red-600);
+  background: var(--red-50);
+}
+.form-field.has-error input:focus {
+  box-shadow: 0 0 0 4px var(--red-50);
+}
+.field-error {
+  display: none;
+  align-items: center;
+  gap: 6px;
+  font-size: 0.82rem;
+  color: var(--red-600);
+}
+.field-error svg { width: 14px; height: 14px; flex-shrink: 0; }
+.form-field.has-error .field-error { display: flex; }
+
+/* Ligne d'options (se souvenir / mot de passe oublié) */
+.form-options {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  margin-top: -6px;
+}
+.forgot-link {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--blue-600);
+  transition: color 0.15s ease;
+}
+.forgot-link:hover { color: var(--blue-700); text-decoration: underline; }
+
+/* Case à cocher (conditions d'utilisation) */
+.checkbox-field {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+}
+.checkbox-field input[type="checkbox"] {
+  appearance: none;
+  -webkit-appearance: none;
+  width: 19px;
+  height: 19px;
+  flex-shrink: 0;
+  margin-top: 1px;
+  border: 1.6px solid var(--border);
+  border-radius: 6px;
+  background: var(--surface-0);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+.checkbox-field input[type="checkbox"]:hover { border-color: var(--ink-300); }
+.checkbox-field input[type="checkbox"]:checked {
+  background: var(--blue-600);
+  border-color: var(--blue-600);
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none'%3E%3Cpath d='M4 12l5 5L20 6' stroke='white' stroke-width='2.6' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: 13px;
+}
+.checkbox-field label {
+  font-size: 0.85rem;
+  color: var(--ink-700);
+  line-height: 1.5;
+}
+.checkbox-field a { color: var(--blue-600); font-weight: 600; }
+.checkbox-field a:hover { text-decoration: underline; }
+
+/* =========================================================
+   Boutons
+   ========================================================= */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  width: 100%;
+  padding: 13px 22px;
+  border-radius: 12px;
+  font-size: 0.98rem;
+  font-weight: 600;
+  border: 1px solid transparent;
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background-color 0.15s ease, border-color 0.15s ease;
+}
+.btn-primary {
+  background: var(--blue-600);
+  color: #fff;
+  box-shadow: var(--shadow-sm);
+}
+.btn-primary:hover { background: var(--blue-700); transform: translateY(-1px); }
+.btn-primary:active { transform: translateY(0); }
+.btn-primary:disabled {
+  background: var(--ink-300);
+  cursor: not-allowed;
+  transform: none;
+  box-shadow: none;
+}
+
+.btn-google {
+  background: var(--surface-0);
+  color: var(--ink-900);
+  border-color: var(--border);
+}
+.btn-google:hover { border-color: var(--ink-300); background: var(--surface-50); }
+.btn-google svg { width: 18px; height: 18px; }
+
+/* =========================================================
+   Séparateur "ou"
+   ========================================================= */
+.auth-divider {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 6px 0;
+}
+.auth-divider::before,
+.auth-divider::after {
+  content: "";
+  flex: 1;
+  height: 1px;
+  background: var(--border);
+}
+.auth-divider span {
+  font-size: 0.8rem;
+  color: var(--ink-300);
+  font-weight: 500;
+}
+
+/* =========================================================
+   Bandeau de succès (mot de passe oublié)
+   ========================================================= */
+.auth-success {
+  display: none;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--green-50);
+  border: 1px solid #BEE9CE;
+  border-radius: var(--radius-sm);
+  padding: 14px 16px;
+  margin-top: 4px;
+}
+.auth-success.is-visible { display: flex; }
+.auth-success svg { width: 18px; height: 18px; color: var(--green-600); flex-shrink: 0; margin-top: 1px; }
+.auth-success p { font-size: 0.88rem; color: var(--ink-700); line-height: 1.5; }
+.auth-success strong { color: var(--ink-900); }
+
+/* =========================================================
+   Pied de carte (liens de navigation)
+   ========================================================= */
+.auth-footer-text {
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--ink-500);
+  margin-top: 26px;
+}
+.auth-footer-text a {
+  color: var(--blue-600);
+  font-weight: 600;
+}
+.auth-footer-text a:hover { text-decoration: underline; }
+
+.auth-legal-note {
+  text-align: center;
+  font-size: 0.78rem;
+  color: var(--ink-300);
+  margin-top: 22px;
+  line-height: 1.5;
+}
+.auth-legal-note a { color: var(--ink-500); font-weight: 500; }
+.auth-legal-note a:hover { color: var(--blue-600); }
+
+/* =========================================================
+   Responsive
+   ========================================================= */
+@media (max-width: 640px) {
+  .auth-topbar { padding: 20px 18px; }
+  .auth-back-link span { display: none; }
+  .auth-main { padding: 12px 16px 40px; }
+  .auth-card { padding: 28px 22px; border-radius: var(--radius-md); }
+  .auth-card h1 { font-size: 1.3rem; }
+}
+
+@media (max-width: 360px) {
+  .auth-card { padding: 24px 16px; }
+}

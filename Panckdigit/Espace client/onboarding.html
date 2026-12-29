@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bienvenue sur PANCKDIGIT — Configurons votre espace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Sora:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="onboarding.css">
+</head>
+<body>
+
+<div class="ob-shell">
+
+  <!-- En-tête : logo + progression -->
+  <header class="ob-header">
+    <div class="ob-logo">
+      <span class="ob-logo-mark" aria-hidden="true"></span>
+      <span class="ob-logo-word">PANCKDIGIT</span>
+    </div>
+    <div class="ob-progress" role="progressbar" aria-valuemin="1" aria-valuemax="7" aria-valuenow="1">
+      <span class="ob-progress-label" id="progressLabel">Étape 1 sur 7</span>
+      <div class="ob-progress-track">
+        <div class="ob-progress-fill" id="progressFill"></div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Contenu principal, injecté par JS -->
+  <main class="ob-main" id="obMain" aria-live="polite"></main>
+
+  <!-- Navigation -->
+  <footer class="ob-nav">
+    <button type="button" class="ob-btn ob-btn-ghost" id="btnBack">Retour</button>
+    <button type="button" class="ob-btn ob-btn-primary" id="btnNext" disabled>Continuer</button>
+  </footer>
+
+</div>
+
+<script src="onboarding.js"></script>
+</body>
+</html>

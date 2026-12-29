@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FAQ — PANCKDIGIT | Questions fréquentes</title>
+<meta name="description" content="Toutes les réponses à vos questions sur PANCKDIGIT : le produit, l'IA, les tarifs, votre compte et la sécurité de vos données. Recherchez ou parcourez par catégorie.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="faq.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="logo">
+      <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <rect width="32" height="32" rx="9" fill="url(#g1)"/>
+        <path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="16" cy="16.5" r="2.1" fill="white"/>
+        <defs><linearGradient id="g1" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs>
+      </svg>
+      PANCKDIGIT
+    </a>
+    <nav class="nav-desktop" aria-label="Navigation principale">
+      <div class="nav-links">
+        <a href="index.html" >Accueil</a>
+        <a href="fonctionnalites.html">Fonctionnalités</a>
+        <a href="tarifs.html">Tarifs</a>
+        <a href="faq.html" aria-current="page">FAQ</a>
+      </div>
+      <div class="header-cta">
+        <a href="connexion.html" class="btn btn-ghost btn-sm">Connexion</a>
+        <a href="inscription.html" class="btn btn-primary btn-sm">Commencer gratuitement</a>
+      </div>
+    </nav>
+    <button type="button" class="menu-toggle" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="mobile-nav"><span></span></button>
+  </div>
+
+</header>
+<nav class="mobile-nav" id="mobile-nav" aria-label="Navigation mobile">
+  <ul>
+    <li><a href="index.html">Accueil</a></li>
+    <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+    <li><a href="tarifs.html">Tarifs</a></li>
+    <li><a href="faq.html">FAQ</a></li>
+    
+  </ul>
+  <div class="mobile-cta">
+    <a href="inscription.html" class="btn btn-primary btn-block">Commencer gratuitement</a>
+    <a href="connexion.html" class="btn btn-ghost btn-block">Connexion</a>
+  </div>
+</nav>
+
+<main>
+
+<!-- ============ HERO + SEARCH ============ -->
+<section class="faq-hero">
+  <div class="container">
+    <span class="kicker">Centre d'aide PANCKDIGIT</span>
+    <h1>Les réponses à vos questions.</h1>
+    <p>Retrouvez rapidement les informations essentielles sur le produit, l'IA, les tarifs et votre compte — ou recherchez directement ce que vous cherchez.</p>
+    <div class="faq-search">
+      <span class="search-ico"><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></span>
+      <input type="search" id="faq-search" placeholder="Rechercher une question..." aria-label="Rechercher dans la FAQ">
+      <button type="button" class="search-clear" aria-label="Effacer la recherche">
+        <svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="M6 6l12 12M18 6L6 18" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+      </button>
+    </div>
+    <p class="faq-search-hint">Ou parcourez les questions par catégorie ci-dessous.</p>
+  </div>
+</section>
+
+<!-- ============ CATEGORIES ============ -->
+<nav class="faq-categories" aria-label="Catégories de la FAQ">
+  <div class="container">
+    <div class="faq-cat-scroll">
+      <button type="button" class="faq-cat-btn" data-category="toutes" aria-pressed="true">Toutes</button>
+      <button type="button" class="faq-cat-btn" data-category="general"><span class="fc-num">01</span>Général</button>
+      <button type="button" class="faq-cat-btn" data-category="fonctionnement"><span class="fc-num">02</span>Fonctionnement</button>
+      <button type="button" class="faq-cat-btn" data-category="compte"><span class="fc-num">03</span>Compte</button>
+      <button type="button" class="faq-cat-btn" data-category="fonctionnalites"><span class="fc-num">04</span>Fonctionnalités</button>
+      <button type="button" class="faq-cat-btn" data-category="ia"><span class="fc-num">05</span>Intelligence artificielle</button>
+      <button type="button" class="faq-cat-btn" data-category="tarifs"><span class="fc-num">06</span>Tarifs &amp; abonnement</button>
+      <button type="button" class="faq-cat-btn" data-category="securite"><span class="fc-num">07</span>Données &amp; sécurité</button>
+      <button type="button" class="faq-cat-btn" data-category="assistance"><span class="fc-num">08</span>Assistance</button>
+    </div>
+  </div>
+</nav>
+
+<!-- ============ FAQ GROUPS ============ -->
+<section class="faq-groups">
+  <div class="container">
+
+    <!-- 01 Général -->
+    <div class="faq-group" data-group="general">
+      <div class="faq-group-head"><span class="fg-index">01</span><h2>Général</h2></div>
+      <div class="faq-list premium">
+        <div class="faq-item" data-open="false" data-category="general">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">01</span><span class="q-text">Qu'est-ce que PANCKDIGIT&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">PANCKDIGIT est une plateforme SaaS qui centralise la gestion financière, les ventes, le marketing et les objectifs d'une entreprise, avec des recommandations générées par l'IA pour savoir quoi faire au quotidien.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="general">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">02</span><span class="q-text">À qui s'adresse PANCKDIGIT&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">À toute personne qui pilote une activité : entrepreneurs, freelances, e-commerçants et petites entreprises qui veulent centraliser leur suivi plutôt que de jongler entre plusieurs outils.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="general">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">03</span><span class="q-text">Quel problème PANCKDIGIT permet-il de résoudre&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">PANCKDIGIT réunit des données habituellement dispersées entre plusieurs outils, puis les transforme en une vision claire de votre activité et en actions concrètes à mener.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="general">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">04</span><span class="q-text">Est-ce que PANCKDIGIT convient aux débutants&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui. La formule Gratuite est pensée pour découvrir le produit et poser des bases financières claires dès les premiers mois d'activité.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="general">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">05</span><span class="q-text">Est-ce que PANCKDIGIT convient aux freelances&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, de nombreux freelances utilisent PANCKDIGIT pour suivre leur trésorerie et leurs prospects sans y consacrer des heures chaque semaine.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="general">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">06</span><span class="q-text">Est-ce que PANCKDIGIT convient aux petites entreprises&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui. Les formules Pro et Business ajoutent le CRM, le suivi marketing et, pour Business, la gestion d'une petite équipe jusqu'à 5 membres.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="general">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">07</span><span class="q-text">Dois-je avoir une entreprise déclarée pour utiliser PANCKDIGIT&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Non. PANCKDIGIT peut être utilisé dès que vous avez une activité à suivre, déclarée ou en cours de structuration.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 02 Fonctionnement -->
+    <div class="faq-group" data-group="fonctionnement">
+      <div class="faq-group-head"><span class="fg-index">02</span><h2>Fonctionnement</h2></div>
+      <div class="faq-list premium">
+        <div class="faq-item" data-open="false" data-category="fonctionnement">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">08</span><span class="q-text">Comment fonctionne PANCKDIGIT&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Vos données sont organisées dans un tableau de bord central, analysées pour repérer des opportunités, puis transformées en recommandations que vous pouvez suivre comme des actions concrètes.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnement">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">09</span><span class="q-text">Comment commencer à utiliser PANCKDIGIT&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Créez un compte gratuit, renseignez quelques informations sur votre activité, puis commencez à suivre vos finances et vos ventes dès les premières minutes.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnement">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">10</span><span class="q-text">Que dois-je renseigner lors de mon inscription&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Votre nom, le nom de votre activité et une adresse e-mail suffisent pour démarrer. Vous complétez ensuite vos données financières et commerciales à votre rythme.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnement">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">11</span><span class="q-text">Comment PANCKDIGIT m'aide-t-il à piloter mon activité&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">En réunissant vos finances, vos ventes et votre marketing dans un seul espace, puis en vous indiquant chaque jour les actions qui méritent votre attention.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnement">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">12</span><span class="q-text">Comment fonctionne le système de recommandations&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">BusinessMentor AI analyse vos données disponibles pour identifier des écarts ou des opportunités, puis propose une action classée par niveau de priorité.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnement">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">13</span><span class="q-text">Comment PANCKDIGIT transforme-t-il mes données en actions&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Chaque recommandation peut être convertie en action suivie dans Action Planner, avec une échéance et un statut, pour ne pas rester une simple idée.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnement">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">14</span><span class="q-text">Qu'est-ce que « Que dois-je faire aujourd'hui&nbsp;? »&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">C'est une liste quotidienne d'actions prioritaires générée à partir de vos données — prospects à relancer, campagne à vérifier, objectif à suivre — pour savoir par où commencer chaque jour.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 03 Compte -->
+    <div class="faq-group" data-group="compte">
+      <div class="faq-group-head"><span class="fg-index">03</span><h2>Compte</h2></div>
+      <div class="faq-list premium">
+        <div class="faq-item" data-open="false" data-category="compte">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">15</span><span class="q-text">Comment créer un compte&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Depuis la page « Commencer gratuitement », renseignez votre nom, votre e-mail et un mot de passe. Aucune carte bancaire n'est demandée pour la formule Gratuite.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="compte">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">16</span><span class="q-text">Puis-je modifier mes informations&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, vos informations de compte et d'activité restent modifiables à tout moment depuis les paramètres de votre espace.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="compte">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">17</span><span class="q-text">Comment réinitialiser mon mot de passe&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Depuis la page de connexion, un lien « mot de passe oublié » vous permet de recevoir un e-mail de réinitialisation.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="compte">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">18</span><span class="q-text">Comment supprimer mon compte&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Vous pouvez demander la suppression de votre compte depuis vos paramètres ou en contactant notre équipe. La suppression est définitive.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="compte">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">19</span><span class="q-text">Puis-je utiliser PANCKDIGIT depuis mon téléphone&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, PANCKDIGIT est entièrement responsive et fonctionne aussi bien sur mobile, tablette que sur ordinateur.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 04 Fonctionnalités -->
+    <div class="faq-group" data-group="fonctionnalites">
+      <div class="faq-group-head"><span class="fg-index">04</span><h2>Fonctionnalités</h2></div>
+      <div class="faq-list premium">
+        <div class="faq-item" data-open="false" data-category="fonctionnalites">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">20</span><span class="q-text">À quoi sert le Dashboard&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Le Dashboard réunit en un coup d'œil vos indicateurs clés : chiffre d'affaires, dépenses, bénéfice, ventes et progression de vos objectifs.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnalites">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">21</span><span class="q-text">À quoi sert ProfitMax&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">ProfitMax suit vos revenus, vos dépenses par catégorie et l'évolution de votre bénéfice pour comprendre votre rentabilité réelle.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnalites">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">22</span><span class="q-text">À quoi sert SalesCoach&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">SalesCoach structure le suivi de vos prospects et clients sous forme de pipeline, et identifie les opportunités sans activité depuis plusieurs jours.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnalites">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">23</span><span class="q-text">À quoi sert AdGenius&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">AdGenius centralise le suivi de vos campagnes publicitaires — budget, résultats, coût par résultat — pour mieux comprendre vos actions marketing.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnalites">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">24</span><span class="q-text">À quoi sert Goal2Business&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Goal2Business transforme un objectif comme un chiffre d'affaires mensuel en actions commerciales et marketing mesurables.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnalites">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">25</span><span class="q-text">À quoi sert BusinessMentor AI&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">BusinessMentor AI analyse vos données pour répondre à vos questions et proposer des pistes concrètes sur votre activité.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnalites">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">26</span><span class="q-text">À quoi sert Action Planner&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Action Planner transforme une recommandation en action suivie, avec une échéance et un statut clair — à faire, en cours, terminé.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnalites">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">27</span><span class="q-text">Puis-je suivre mes revenus et mes dépenses&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, c'est le rôle principal de ProfitMax, disponible dès la formule Gratuite dans une version basique.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnalites">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">28</span><span class="q-text">Puis-je suivre mes prospects&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, via SalesCoach, disponible à partir de la formule Pro, avec un pipeline complet du premier contact à la vente.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="fonctionnalites">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">29</span><span class="q-text">Puis-je suivre mes objectifs&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, un objectif de base est disponible dès la formule Gratuite, et Goal2Business propose un plan complet à partir de Pro.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 05 Intelligence artificielle -->
+    <div class="faq-group" data-group="ia">
+      <div class="faq-group-head"><span class="fg-index">05</span><h2>Intelligence artificielle</h2></div>
+      <div class="faq-list premium">
+        <div class="faq-item" data-open="false" data-category="ia">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">30</span><span class="q-text">Comment fonctionne l'intelligence artificielle de PANCKDIGIT&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">BusinessMentor AI analyse les données disponibles dans votre espace — finances, ventes, marketing — pour repérer des écarts et proposer des recommandations concrètes.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="ia">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">31</span><span class="q-text">Que peut faire BusinessMentor AI&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Il peut identifier des problèmes, recommander des actions, aider à prioriser vos tâches et répondre à des questions sur votre activité à partir de vos données.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="ia">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">32</span><span class="q-text">Les recommandations sont-elles personnalisées&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, elles s'appuient sur les données propres à votre activité et évoluent à mesure que vous utilisez PANCKDIGIT.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="ia">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">33</span><span class="q-text">L'IA remplace-t-elle un expert-comptable ou un conseiller professionnel&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Non. BusinessMentor AI propose des pistes basées sur vos données disponibles ; elle ne remplace pas l'avis d'un professionnel pour vos décisions importantes.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="ia">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">34</span><span class="q-text">Mes données sont-elles utilisées pour générer les recommandations&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, uniquement vos propres données servent à générer vos recommandations personnelles — elles ne sont pas mélangées à celles d'autres utilisateurs.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 06 Tarifs & abonnement -->
+    <div class="faq-group" data-group="tarifs">
+      <div class="faq-group-head"><span class="fg-index">06</span><h2>Tarifs &amp; abonnement</h2></div>
+      <div class="faq-list premium">
+        <div class="faq-item" data-open="false" data-category="tarifs">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">35</span><span class="q-text">PANCKDIGIT propose-t-il une offre gratuite&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, la formule Gratuite est disponible sans limite de durée et sans carte bancaire, avec le Dashboard de base et un suivi financier essentiel.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="tarifs">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">36</span><span class="q-text">Quels sont les différents abonnements&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Trois formules : Gratuit (0 FCFA/mois), Pro (15 000 FCFA/mois) et Business (35 000 FCFA/mois), avec 20% de réduction en facturation annuelle. Le détail complet est sur la page Tarifs.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="tarifs">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">37</span><span class="q-text">Quelle est la différence entre les offres&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Pro ajoute le CRM, AdGenius et les modules illimités. Business ajoute des analyses avancées, un volume de crédits IA plus élevé et la gestion d'équipe. Voir le tableau comparatif sur tarifs.html.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="tarifs">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">38</span><span class="q-text">Puis-je changer de formule&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, à tout moment depuis votre espace de facturation. Le changement est immédiat et ajusté au prorata de la période en cours.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="tarifs">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">39</span><span class="q-text">Puis-je annuler mon abonnement&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Oui, sans engagement. L'annulation prend effet à la fin de la période déjà facturée.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="tarifs">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">40</span><span class="q-text">Comment fonctionne la facturation&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Au choix mensuelle ou annuelle, en FCFA. La facturation annuelle offre une réduction de 20% par rapport au tarif mensuel.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="tarifs">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">41</span><span class="q-text">Comment fonctionnent les crédits IA&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Chaque formule inclut un volume de crédits IA renouvelé chaque mois. Une recommandation générée par BusinessMentor AI consomme des crédits, dont le solde est visible dans votre espace. Détails sur tarifs.html.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 07 Données & sécurité -->
+    <div class="faq-group" data-group="securite">
+      <div class="faq-group-head"><span class="fg-index">07</span><h2>Données &amp; sécurité</h2></div>
+      <div class="faq-list premium">
+        <div class="faq-item" data-open="false" data-category="securite">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">42</span><span class="q-text">Comment mes données sont-elles protégées&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Vos données sont hébergées de manière sécurisée et ne sont accessibles que depuis votre compte authentifié. Nous communiquerons le détail technique complet à mesure qu'il sera finalisé.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="securite">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">43</span><span class="q-text">Qui peut accéder à mes données&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Vous seul, et les membres d'équipe que vous invitez sur un plan Business. L'équipe PANCKDIGIT n'accède à vos données que pour des raisons de support, avec votre accord.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="securite">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">44</span><span class="q-text">PANCKDIGIT vend-il mes données&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Non. Vos données servent uniquement à faire fonctionner votre espace PANCKDIGIT et à générer vos propres recommandations.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="securite">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">45</span><span class="q-text">Que se passe-t-il avec mes données si je supprime mon compte&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Vos données sont supprimées de manière définitive après la suppression de votre compte, selon le délai indiqué au moment de la suppression.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <!-- 08 Assistance -->
+    <div class="faq-group" data-group="assistance">
+      <div class="faq-group-head"><span class="fg-index">08</span><h2>Assistance</h2></div>
+      <div class="faq-list premium">
+        <div class="faq-item" data-open="false" data-category="assistance">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">46</span><span class="q-text">Comment contacter PANCKDIGIT&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Depuis votre espace PANCKDIGIT une fois connecté, ou via le bouton « Contacter PANCKDIGIT » ci-dessous. Les plans Pro et Business bénéficient d'un support prioritaire.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="assistance">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">47</span><span class="q-text">Que faire si je rencontre un problème&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Contactez notre équipe en décrivant le problème rencontré ; nous reviendrons vers vous avec la solution ou l'information nécessaire.</div></div>
+        </div>
+        <div class="faq-item" data-open="false" data-category="assistance">
+          <button type="button" class="faq-question" aria-expanded="false"><span class="q-index">48</span><span class="q-text">Où puis-je obtenir de l'aide&nbsp;?</span><span class="plus"></span></button>
+          <div class="faq-answer"><div class="faq-answer-inner">Cette FAQ couvre les questions les plus fréquentes. Pour tout autre sujet, notre équipe reste disponible directement depuis votre espace.</div></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="faq-no-results">
+      <div class="nr-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/><path d="M21 21l-4.3-4.3" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+      <strong>Aucun résultat</strong>
+      <p>Essayez un autre mot-clé ou parcourez une catégorie différente ci-dessus.</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- ============ HELP BLOCK ============ -->
+<section class="section-tight section-alt section-border-top">
+  <div class="container">
+    <div class="faq-help">
+      <div class="help-ico"><svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 15a3 3 0 100-6 3 3 0 000 6z" stroke="currentColor" stroke-width="1.8"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg></div>
+      <h2>Vous ne trouvez pas votre réponse&nbsp;?</h2>
+      <p>Notre équipe est là pour vous aider.</p>
+      <div class="help-actions">
+        <a href="contact.html" class="btn btn-primary">Contacter PANCKDIGIT</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CTA FINAL ============ -->
+<section class="section">
+  <div class="container">
+    <div class="cta-final">
+      <h2>Prêt à mieux piloter votre activité&nbsp;?</h2>
+      <p>Créez votre compte gratuitement et recevez vos premières recommandations en quelques minutes.</p>
+      <div class="hero-actions">
+        <a href="inscription.html" class="btn btn-light">Commencer gratuitement</a>
+        <a href="fonctionnalites.html" class="btn btn-ghost">Découvrir les fonctionnalités</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <a href="index.html" class="logo">
+          <svg class="logo-mark" viewBox="0 0 32 32" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true"><rect width="32" height="32" rx="9" fill="url(#g3)"/><path d="M9 20.5L16 10.5L23 20.5" stroke="white" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="16" cy="16.5" r="2.1" fill="white"/><defs><linearGradient id="g3" x1="0" y1="0" x2="32" y2="32"><stop stop-color="#4A78FF"/><stop offset="1" stop-color="#1B3FD1"/></linearGradient></defs></svg>
+          PANCKDIGIT
+        </a>
+        <p>Le copilote digital des entrepreneurs, freelances et petites entreprises qui veulent piloter leur activité avec clarté.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Produit</h4>
+        <ul>
+          <li><a href="fonctionnalites.html">Fonctionnalités</a></li>
+          <li><a href="tarifs.html">Tarifs</a></li>
+          
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Ressources</h4>
+        <ul>
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="faq.html">Centre d'aide</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Entreprise</h4>
+        <ul>
+          <li><a href="apropos.html">À propos</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <ul>
+          <li><a href="Confidentialite.html">Confidentialité</a></li>
+          <li><a href="condition.html">Conditions d'utilisation</a></li>
+          <li><a href="mention.html">Mentions légales</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 PANCKDIGIT. Tous droits réservés.</span>
+      <div class="footer-social">
+        <a href="https://linkedin.com" aria-label="LinkedIn"><svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 11-.02 5 2.5 2.5 0 01.02-5zM3 9h4v12H3zM9 9h3.8v1.7h.05c.53-.95 1.83-1.95 3.77-1.95 4.03 0 4.78 2.5 4.78 5.76V21h-4v-5.6c0-1.34-.02-3.06-1.87-3.06-1.87 0-2.16 1.46-2.16 2.96V21H9z"/></svg></a>
+        <a href="https://x.com" aria-label="X"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M18.9 2H22l-7.6 8.7L23 22h-6.8l-5.3-6.9L4.8 22H1.7l8.1-9.3L1 2h6.9l4.8 6.3zm-1.2 18h1.9L7.4 4H5.4z"/></svg></a>
+        <a href="https://instagram.com" aria-label="Instagram"><svg width="15" height="15" viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+<script src="faq.js"></script>
+</body>
+</html>
